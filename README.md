@@ -2,7 +2,25 @@
 
 A client-facing Streamlit dashboard for competitive positioning, product pricing, marketing priorities, restaurant and wholesale opportunities, freezer retail feasibility, and financial planning.
 
-## Run locally
+## Fast web version for Vercel
+
+The `web/` directory contains the client dashboard as a static web application. It preserves the approved public research, three geographic markets, charts, pricing availability, restaurant and freezer opportunities, and editable financial scenarios. Pages and calculations run in the browser, without a Python server or startup cycle. Financial inputs are kept in page memory and are not transmitted to a backend.
+
+Preview locally:
+
+```bash
+python3 -m http.server 8765 --directory web
+```
+
+Open http://127.0.0.1:8765 . For Vercel, use `web` as the project root and the **Other** framework preset. No build command or dependency installation is required. The Streamlit version remains available as a separate application.
+
+Validate the web data and calculations:
+
+```bash
+node --test tests/web/*.test.mjs
+```
+
+## Run the Streamlit version locally
 
 Python 3.12 is the tested runtime.
 
