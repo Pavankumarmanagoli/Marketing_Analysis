@@ -1,0 +1,3710 @@
+{
+  "edition": "Client-facing application export",
+  "tables": {
+    "company_dimension": [
+      {
+        "company_id": "C001",
+        "company_name": "Dizzy Creek Craft Beef",
+        "company_types": "Direct Wagyu producer; online retailer"
+      },
+      {
+        "company_id": "C002",
+        "company_name": "Snake River Farms",
+        "company_types": "Premium beef brand; online retailer"
+      },
+      {
+        "company_id": "C003",
+        "company_name": "Imperial American Wagyu",
+        "company_types": "Premium beef brand; foodservice supplier"
+      },
+      {
+        "company_id": "C004",
+        "company_name": "Mishima Reserve",
+        "company_types": "Premium beef brand; foodservice supplier"
+      },
+      {
+        "company_id": "C005",
+        "company_name": "HeartBrand Beef",
+        "company_types": "Direct Wagyu producer; premium beef brand; online retailer"
+      },
+      {
+        "company_id": "C006",
+        "company_name": "Lone Mountain Wagyu",
+        "company_types": "Direct Wagyu producer; online retailer"
+      },
+      {
+        "company_id": "C007",
+        "company_name": "Holy Grail Steak Co.",
+        "company_types": "Online retailer"
+      },
+      {
+        "company_id": "C008",
+        "company_name": "Allen Brothers",
+        "company_types": "Foodservice supplier; online retailer"
+      },
+      {
+        "company_id": "C009",
+        "company_name": "Crowd Cow",
+        "company_types": "Online retailer; multi-producer sourcing"
+      },
+      {
+        "company_id": "C010",
+        "company_name": "KC Cattle Company",
+        "company_types": "Direct Wagyu producer; online retailer"
+      },
+      {
+        "company_id": "C011",
+        "company_name": "Creekstone Farms",
+        "company_types": "Premium beef producer; foodservice supplier"
+      },
+      {
+        "company_id": "C012",
+        "company_name": "Japan Premium Beef",
+        "company_types": "Regional butcher; foodservice supplier"
+      },
+      {
+        "company_id": "C013",
+        "company_name": "Tomoe Food Services",
+        "company_types": "Importer; distributor; foodservice supplier"
+      },
+      {
+        "company_id": "C014",
+        "company_name": "New York Prime Beef",
+        "company_types": "Online retailer; foodservice supplier"
+      },
+      {
+        "company_id": "C015",
+        "company_name": "Lobel's of New York",
+        "company_types": "Regional butcher; online retailer"
+      },
+      {
+        "company_id": "C016",
+        "company_name": "Piccinini Bros",
+        "company_types": "Regional butcher; foodservice supplier"
+      },
+      {
+        "company_id": "C017",
+        "company_name": "Paisanos Provisions",
+        "company_types": "Regional butcher; distributor"
+      },
+      {
+        "company_id": "C018",
+        "company_name": "Master Purveyors",
+        "company_types": "Regional butcher; foodservice supplier"
+      },
+      {
+        "company_id": "C019",
+        "company_name": "Farmingdale Meat Market / Main Street Wholesale Meats",
+        "company_types": "Regional butcher; distributor"
+      },
+      {
+        "company_id": "C020",
+        "company_name": "Catskill Farm & Livestock Co.",
+        "company_types": "Direct Wagyu producer"
+      },
+      {
+        "company_id": "C021",
+        "company_name": "Adventure in Food Trading",
+        "company_types": "Distributor; potential distribution partner"
+      },
+      {
+        "company_id": "C022",
+        "company_name": "Pat LaFrieda Meat Purveyors",
+        "company_types": "Premium beef supplier; foodservice supplier"
+      },
+      {
+        "company_id": "C023",
+        "company_name": "DeBragga",
+        "company_types": "Regional butcher; online retailer; foodservice supplier"
+      },
+      {
+        "company_id": "C024",
+        "company_name": "D'Artagnan",
+        "company_types": "Distributor; online retailer; foodservice supplier"
+      },
+      {
+        "company_id": "C025",
+        "company_name": "Fossil Farms",
+        "company_types": "Distributor; foodservice supplier; online retailer"
+      },
+      {
+        "company_id": "C026",
+        "company_name": "Marx Foodservice",
+        "company_types": "Distributor; foodservice supplier"
+      },
+      {
+        "company_id": "C027",
+        "company_name": "Rastelli Foods Group",
+        "company_types": "Premium beef supplier; distributor; foodservice supplier"
+      },
+      {
+        "company_id": "C028",
+        "company_name": "Korean Butchery",
+        "company_types": "Regional butcher; online retailer"
+      },
+      {
+        "company_id": "C029",
+        "company_name": "Performance Foodservice Metro NY",
+        "company_types": "Distributor; foodservice supplier; indirect competitor"
+      },
+      {
+        "company_id": "C030",
+        "company_name": "Kuro American Wagyu",
+        "company_types": "Premium beef brand"
+      },
+      {
+        "company_id": "C031",
+        "company_name": "Wagyu X",
+        "company_types": "Direct Wagyu producer; online retailer"
+      },
+      {
+        "company_id": "C032",
+        "company_name": "Red Top Farms",
+        "company_types": "Premium beef brand"
+      },
+      {
+        "company_id": "C033",
+        "company_name": "Sakura Wagyu Farms",
+        "company_types": "Premium beef brand; foodservice supplier; online retailer"
+      },
+      {
+        "company_id": "C034",
+        "company_name": "Washugyu / Super Prime Beef",
+        "company_types": "Premium beef producer; foodservice supplier"
+      },
+      {
+        "company_id": "C035",
+        "company_name": "Wagyu Master USA",
+        "company_types": "Importer; distributor"
+      }
+    ],
+    "market_membership": [
+      {
+        "market": "United States",
+        "company_id": "C002",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C003",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C004",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C005",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C006",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C007",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C008",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C009",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C010",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C011",
+        "role": "Competitor"
+      },
+      {
+        "market": "United States",
+        "company_id": "C001",
+        "role": "Reference company"
+      },
+      {
+        "market": "New York",
+        "company_id": "C012",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C013",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C014",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C015",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C016",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C017",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C018",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C019",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C020",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C021",
+        "role": "Competitor"
+      },
+      {
+        "market": "New York",
+        "company_id": "C001",
+        "role": "Reference company"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C013",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C014",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C022",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C023",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C024",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C025",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C026",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C027",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C028",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C029",
+        "role": "Competitor"
+      },
+      {
+        "market": "New Jersey",
+        "company_id": "C001",
+        "role": "Reference company"
+      }
+    ],
+    "p2_company_metrics": [
+      {
+        "company_id": "C001",
+        "company_name": "Dizzy Creek Craft Beef",
+        "business_model": "Ranch-direct American Wagyu",
+        "channels": "Case collections; mixed bundles; bulk shares; gift cards and corporate concierge",
+        "acquisition_retention": "Ranch story, product collections, gifting; subscription/loyalty not established in collected pages",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "company_id": "C002",
+        "company_name": "Snake River Farms",
+        "business_model": "Vertically managed branded American Wagyu; Double R Ranch separate",
+        "channels": "DTC, wholesale, corporate gifts, subscriptions, rewards",
+        "acquisition_retention": "Recipes, grading education, email capture, rewards, gifting and replenishment; no effectiveness measured",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "company_id": "C003",
+        "company_name": "Imperial American Wagyu",
+        "business_model": "American Wagyu producer brand serving trade and retail partners",
+        "channels": "Where-to-buy partners; foodservice inquiry",
+        "acquisition_retention": "Become a Partner CTA and cut education; no owned DTC conversion assumption",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "company_id": "C004",
+        "company_name": "Mishima Reserve",
+        "business_model": "American Wagyu producer brand; Sugar Mountain affiliate",
+        "channels": "Retail through linked Crowd Cow; wholesale email; restaurant discovery",
+        "acquisition_retention": "Supplier storytelling and where-to-try; linked retailer price belongs to retailer channel",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "company_id": "C005",
+        "company_name": "HeartBrand Beef",
+        "business_model": "Certified Akaushi-branded American beef",
+        "channels": "DTC, subscription, corporate gifting",
+        "acquisition_retention": "Recipe and Akaushi education, subscriptions, gift collections; product-page reviews",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "company_id": "C006",
+        "company_name": "Lone Mountain Wagyu",
+        "business_model": "New Mexico fullblood Wagyu ranch brand",
+        "channels": "DTC, wholesale cases, Wagyu Club, rewards",
+        "acquisition_retention": "Fullblood differentiation, recipes and membership; distinguish from crossbred American Wagyu",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "company_id": "C007",
+        "company_name": "Holy Grail Steak Co.",
+        "business_model": "Multi-origin premium steak retailer",
+        "channels": "DTC; American/Japanese/Australian collections and gifts",
+        "acquisition_retention": "Origin and cut navigation, butcher cuts, gifting flights; no verified wholesale sales claim",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "company_id": "C008",
+        "company_name": "Allen Brothers",
+        "business_model": "Premium meat brand with chef and home channels",
+        "channels": "For Chefs, DTC, gifting, subscribe and save",
+        "acquisition_retention": "Chef positioning, restaurant directory, gifting, email and recurring delivery",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "company_id": "C009",
+        "company_name": "Crowd Cow",
+        "business_model": "Multi-producer premium meat retailer",
+        "channels": "DTC, corporate gifts, subscriptions, Moolah rewards",
+        "acquisition_retention": "Supplier stories, recipes, gifts by recipient/budget and retention programs",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "company_id": "C010",
+        "company_name": "KC Cattle Company",
+        "business_model": "Veteran-raised American Wagyu ranch brand",
+        "channels": "DTC, beef boxes, corporate gifts",
+        "acquisition_retention": "Veteran story, recipes, journal, gift content; box reviews do not establish sales volume",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "company_id": "C011",
+        "company_name": "Creekstone Farms",
+        "business_model": "Branded beef processor/supplier; Irodori Wagyu separate from Angus",
+        "channels": "Retail, foodservice, international; linked online shop",
+        "acquisition_retention": "Channel-specific pages and chef positioning; Angus retail prices excluded from Wagyu comparison",
+        "source_url": "https://creekstonefarms.com/"
+      }
+    ],
+    "p2_product_catalog": [
+      {
+        "product_id": "P201",
+        "company_id": "C001",
+        "cut": "ribeye",
+        "product_name": "Butcher case boneless ribeye",
+        "list_usd_per_lb": 73.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 10 lb in product description",
+        "listed_price_usd": 730,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/ribeye-case"
+      },
+      {
+        "product_id": "P202",
+        "company_id": "C001",
+        "cut": "filet",
+        "product_name": "Butcher case filet mignon",
+        "list_usd_per_lb": 96.5,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 10 lb in product description",
+        "listed_price_usd": 965,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/filet-case"
+      },
+      {
+        "product_id": "P203",
+        "company_id": "C001",
+        "cut": "chuck roast",
+        "product_name": "Butcher case chuck roast",
+        "list_usd_per_lb": 12.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 10 lb in product description",
+        "listed_price_usd": 120,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/chuck-roast-case"
+      },
+      {
+        "product_id": "P204",
+        "company_id": "C001",
+        "cut": "burger patties",
+        "product_name": "Butcher case burger patties",
+        "list_usd_per_lb": 16.5,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 10 lb in product description",
+        "listed_price_usd": 165,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/burger-patties"
+      },
+      {
+        "product_id": "P205",
+        "company_id": "C001",
+        "cut": "strip",
+        "product_name": "Butcher case New York strip",
+        "list_usd_per_lb": 64.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 10 lb in current product body",
+        "listed_price_usd": 640,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/new-york-case"
+      },
+      {
+        "product_id": "P206",
+        "company_id": "C001",
+        "cut": "picanha",
+        "product_name": "Butcher case Picanha",
+        "list_usd_per_lb": 31.5,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 10 lb Picanha in current main body",
+        "listed_price_usd": 315,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/picanha"
+      },
+      {
+        "product_id": "P207",
+        "company_id": "C001",
+        "cut": "ground beef",
+        "product_name": "Signature 10 Ground Beef Bundle",
+        "list_usd_per_lb": 11.0,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "10 x 1 lb packs explicitly in current product body",
+        "listed_price_usd": 110,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/wagyu-ground-beef-10lb-bundle"
+      },
+      {
+        "product_id": "P208",
+        "company_id": "C001",
+        "cut": "brisket",
+        "product_name": "American Wagyu brisket",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "range_only",
+        "weight_basis": "published variable 16-20 lb range",
+        "listed_price_usd": 199.99,
+        "package_weight_lb": null,
+        "usd_per_lb_low": 9.999500000000001,
+        "usd_per_lb_high": 12.499375,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/american-wagyu-brisket"
+      },
+      {
+        "product_id": "P209",
+        "company_id": "C002",
+        "cut": "ground beef",
+        "product_name": "Wagyu Ground Beef Brick Pack",
+        "list_usd_per_lb": 14.0,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 14,
+        "package_weight_lb": 1,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/american-wagyu-ground-beef-brick-pack"
+      },
+      {
+        "product_id": "P210",
+        "company_id": "C002",
+        "cut": "ribeye",
+        "product_name": "Wagyu ribeye selected Black 1.5 inch",
+        "list_usd_per_lb": 89.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "average 16 oz; cut to thickness, not fixed weight",
+        "listed_price_usd": 89,
+        "package_weight_lb": 1,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/ribeye-steak"
+      },
+      {
+        "product_id": "P211",
+        "company_id": "C002",
+        "cut": "filet",
+        "product_name": "Wagyu filet selected Black 2 x 4 oz",
+        "list_usd_per_lb": 116.0,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 58,
+        "package_weight_lb": 0.5,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/srf-filet-mignon-stk"
+      },
+      {
+        "product_id": "P212",
+        "company_id": "C010",
+        "cut": "ground beef",
+        "product_name": "Wagyu ground beef box 10 x 1 lb",
+        "list_usd_per_lb": 12.9,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 129,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://kccattlecompany.com/products/wagyu-ground-beef-box"
+      },
+      {
+        "product_id": "P213",
+        "company_id": "C010",
+        "cut": "chuck roast",
+        "product_name": "Wagyu chuck roast box 2 x 3 lb",
+        "list_usd_per_lb": 19.656666666666666,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 117.94,
+        "package_weight_lb": 6,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://kccattlecompany.com/products/wagyu-chuck-roast-box"
+      },
+      {
+        "product_id": "P214",
+        "company_id": "C010",
+        "cut": "ribeye",
+        "product_name": "Wagyu ribeye 16 oz",
+        "list_usd_per_lb": 109.99,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 109.99,
+        "package_weight_lb": 1,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://kccattlecompany.com/products/wagyu-beef-ribeye"
+      },
+      {
+        "product_id": "P215",
+        "company_id": "C005",
+        "cut": "ribeye",
+        "product_name": "Wagyu ribeye Single 14 oz default",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 72,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://heartbrandbeef.com/collections/frontpage/products/ribeye"
+      },
+      {
+        "product_id": "P216",
+        "company_id": "C008",
+        "cut": "filet",
+        "product_name": "Rosewood Texas Wagyu filet 2 x 8 oz",
+        "list_usd_per_lb": 139.95,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximate total package 16 oz",
+        "listed_price_usd": 139.95,
+        "package_weight_lb": 1,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.allenbrothers.com/products/rosewood-wagyu-tenderloin-filet"
+      },
+      {
+        "product_id": "P217",
+        "company_id": "C008",
+        "cut": "ribeye",
+        "product_name": "Rosewood Texas Wagyu ribeye 2 pcs",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "range_only",
+        "weight_basis": "24-28 oz package range",
+        "listed_price_usd": 159.95,
+        "package_weight_lb": null,
+        "usd_per_lb_low": 91.39999999999999,
+        "usd_per_lb_high": 106.63333333333333,
+        "product_url": "https://www.allenbrothers.com/products/rosewood-wagyu-boneless-ribeye-steak"
+      },
+      {
+        "product_id": "P218",
+        "company_id": "C011",
+        "cut": "ribeye",
+        "product_name": "Irodori Sapphire boneless ribeye",
+        "list_usd_per_lb": 61.333333333333336,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "average 18 oz; +/-0.5 oz",
+        "listed_price_usd": 69,
+        "package_weight_lb": 1.125,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://shop.creekstonefarms.com/products/american-wagyu-boneless-ribeye-steak"
+      },
+      {
+        "product_id": "P219",
+        "company_id": "C011",
+        "cut": "filet",
+        "product_name": "Irodori Sapphire filet",
+        "list_usd_per_lb": 102.85714285714286,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "average 7 oz; +/-0.5 oz",
+        "listed_price_usd": 45,
+        "package_weight_lb": 0.4375,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://shop.creekstonefarms.com/products/american-wagyu-filet-mignon"
+      },
+      {
+        "product_id": "P220",
+        "company_id": "C011",
+        "cut": "burger patties",
+        "product_name": "Irodori Wagyu beef patties 2 x 8 oz",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "average 2 x 8 oz; +/-0.5 oz",
+        "listed_price_usd": 16,
+        "package_weight_lb": 1,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://shop.creekstonefarms.com/products/american-wagyu-beef-patties"
+      },
+      {
+        "product_id": "P221",
+        "company_id": "C007",
+        "cut": "burger patties",
+        "product_name": "Tajima American Wagyu burgers 2 x 8 oz",
+        "list_usd_per_lb": 22.0,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 22,
+        "package_weight_lb": 1,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://holygrailsteak.com/collections/american-wagyu/products/holy-grail-burger"
+      },
+      {
+        "product_id": "P222",
+        "company_id": "C007",
+        "cut": "ground beef",
+        "product_name": "Tajima American Wagyu ground beef ~2 lb",
+        "list_usd_per_lb": 15.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 2 lb in collection product label",
+        "listed_price_usd": 30,
+        "package_weight_lb": 2,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://holygrailsteak.com/collections/american-wagyu/products/tajima-american-wagyu-ground-beef"
+      },
+      {
+        "product_id": "P223",
+        "company_id": "C006",
+        "cut": "burger patties",
+        "product_name": "Fullblood Wagyu burger patties from-price",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "not verified",
+        "listed_price_usd": 27.5,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.lonemountainwagyu.com/products/burger-patties"
+      },
+      {
+        "product_id": "P224",
+        "company_id": "C006",
+        "cut": "ground beef",
+        "product_name": "Fullblood Wagyu ground beef",
+        "list_usd_per_lb": 13.75,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "4 x 1 lb in original product body",
+        "listed_price_usd": 55,
+        "package_weight_lb": 4,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.lonemountainwagyu.com/products/ground-beef"
+      },
+      {
+        "product_id": "P225",
+        "company_id": "C009",
+        "cut": "strip",
+        "product_name": "Mishima Wagyu New York strip",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 71.25,
+        "package_weight_lb": 0.75,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-new-york-strip-steak?offer=itufcky8moo"
+      },
+      {
+        "product_id": "P226",
+        "company_id": "C009",
+        "cut": "filet tips",
+        "product_name": "Mishima Wagyu tenderloin tips",
+        "list_usd_per_lb": 39.99,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 39.99,
+        "package_weight_lb": 1,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-tenderloin-tips?offer=iqoa9clz1au"
+      },
+      {
+        "product_id": "P227",
+        "company_id": "C009",
+        "cut": "brisket",
+        "product_name": "Mishima Wagyu whole brisket",
+        "list_usd_per_lb": 25.119999999999997,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 251.2,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-whole-brisket?offer=inh2mjdlzwb"
+      },
+      {
+        "product_id": "P228",
+        "company_id": "C001",
+        "cut": "sirloin tips",
+        "product_name": "Butcher case sirloin tips",
+        "list_usd_per_lb": 16.5,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 10 lb in current product body",
+        "listed_price_usd": 165,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/sirloin-tips"
+      },
+      {
+        "product_id": "P229",
+        "company_id": "C001",
+        "cut": "filet tips",
+        "product_name": "Butcher case filet tips",
+        "list_usd_per_lb": 36.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 10 lb in current product body",
+        "listed_price_usd": 360,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/filet-tips"
+      },
+      {
+        "product_id": "P230",
+        "company_id": "C001",
+        "cut": "short ribs",
+        "product_name": "Butcher case short ribs",
+        "list_usd_per_lb": 29.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "approximately 10 lb in current product body",
+        "listed_price_usd": 290,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/short-ribs"
+      },
+      {
+        "product_id": "P231",
+        "company_id": "C001",
+        "cut": "mixed bundle",
+        "product_name": "The Standard steak bundle",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "not verified",
+        "listed_price_usd": 595,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/the-standard-wagyu-bundle"
+      },
+      {
+        "product_id": "P232",
+        "company_id": "C001",
+        "cut": "beef share",
+        "product_name": "Whole beef share",
+        "list_usd_per_lb": 24.0,
+        "comparison_eligibility": "share_offer_only",
+        "weight_basis": "400 lb packaged beef stated in current main body",
+        "listed_price_usd": 9600,
+        "package_weight_lb": 400,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/american-wagyu-whole-beef"
+      },
+      {
+        "product_id": "P233",
+        "company_id": "C002",
+        "cut": "strip",
+        "product_name": "Wagyu New York strip Black 1 inch",
+        "list_usd_per_lb": 88.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "average 10 oz; cut to thickness",
+        "listed_price_usd": 55,
+        "package_weight_lb": 0.625,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/ny-strip-steak"
+      },
+      {
+        "product_id": "P234",
+        "company_id": "C002",
+        "cut": "burger patties",
+        "product_name": "Wagyu hamburger patties 4 x half lb",
+        "list_usd_per_lb": 16.0,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 32,
+        "package_weight_lb": 2,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/wagyu-hamburger-patties"
+      },
+      {
+        "product_id": "P235",
+        "company_id": "C002",
+        "cut": "sirloin",
+        "product_name": "Wagyu top sirloin Black 6 oz",
+        "list_usd_per_lb": 50.666666666666664,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 19,
+        "package_weight_lb": 0.375,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/top-sirloin-steak"
+      },
+      {
+        "product_id": "P236",
+        "company_id": "C002",
+        "cut": "brisket",
+        "product_name": "Wagyu brisket Black 16-18 lb",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "range_only",
+        "weight_basis": "published variable 16-18 lb range",
+        "listed_price_usd": 199,
+        "package_weight_lb": null,
+        "usd_per_lb_low": 11.055555555555555,
+        "usd_per_lb_high": 12.4375,
+        "product_url": "https://snakeriverfarms.com/products/brisket"
+      },
+      {
+        "product_id": "P237",
+        "company_id": "C001",
+        "cut": "ground beef",
+        "product_name": "Reserve 25 Ground Beef Bundle",
+        "list_usd_per_lb": 11.0,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "25 x 1 lb packs explicitly in original body",
+        "listed_price_usd": 275,
+        "package_weight_lb": 25,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/wagyu-ground-beef-25lb-bundle"
+      },
+      {
+        "product_id": "P238",
+        "company_id": "C001",
+        "cut": "burger patties",
+        "product_name": "American Wagyu Burger Patties 15 x one-third lb",
+        "list_usd_per_lb": 19.0,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "15 x one-third lb;5 lb total explicitly in body",
+        "listed_price_usd": 95,
+        "package_weight_lb": 5,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/wagyu-burger-patties"
+      },
+      {
+        "product_id": "P239",
+        "company_id": "C009",
+        "cut": "strip",
+        "product_name": "Margaret River Wagyu New York strip selected main offer",
+        "list_usd_per_lb": 91.98666666666666,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "stated package weight",
+        "listed_price_usd": 68.99,
+        "package_weight_lb": 0.75,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-new-york-strip-steak?offer=itufcky8moo"
+      },
+      {
+        "product_id": "PX001",
+        "company_id": "C009",
+        "cut": "ground beef",
+        "product_name": "Wagyu Ground Beef",
+        "list_usd_per_lb": 14.99,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 1lb",
+        "listed_price_usd": 14.99,
+        "package_weight_lb": 1.0,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-ground-beef?offer=idiccpurlo3"
+      },
+      {
+        "product_id": "PX002",
+        "company_id": "C009",
+        "cut": "filet",
+        "product_name": "Wagyu Filet Mignon Steak",
+        "list_usd_per_lb": 146.64000000000001,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 6oz",
+        "listed_price_usd": 54.99,
+        "package_weight_lb": 0.375,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-filet-mignon-steak?offer=igiflhbcfmg"
+      },
+      {
+        "product_id": "PX003",
+        "company_id": "C009",
+        "cut": "prime rib roast",
+        "product_name": "Mishima Wagyu Prime Rib",
+        "list_usd_per_lb": 99.99000000000001,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 3lb",
+        "listed_price_usd": 299.97,
+        "package_weight_lb": 3.0,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-ribeye-roast?offer=iaugnutrt7r"
+      },
+      {
+        "product_id": "PX004",
+        "company_id": "C009",
+        "cut": "ribeye",
+        "product_name": "Wagyu Ribeye Steak",
+        "list_usd_per_lb": 108.99,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 16oz",
+        "listed_price_usd": 108.99,
+        "package_weight_lb": 1.0,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-ribeye-steak?offer=ikak0qull7b"
+      },
+      {
+        "product_id": "PX005",
+        "company_id": "C009",
+        "cut": "chuck roast",
+        "product_name": "Wagyu Chuck Roast",
+        "list_usd_per_lb": 28.12,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 1.5lb",
+        "listed_price_usd": 42.18,
+        "package_weight_lb": 1.5,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-chuck-roast?offer=itbjxnxn0vg"
+      },
+      {
+        "product_id": "PX006",
+        "company_id": "C009",
+        "cut": "tomahawk",
+        "product_name": "Wagyu Tomahawk Steak",
+        "list_usd_per_lb": 79.99466666666667,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 1lb 14oz",
+        "listed_price_usd": 149.99,
+        "package_weight_lb": 1.875,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-tomahawk-steak?offer=it0xxffds3o"
+      },
+      {
+        "product_id": "PX007",
+        "company_id": "C009",
+        "cut": "flat iron",
+        "product_name": "Wagyu Flat Iron Steak",
+        "list_usd_per_lb": 63.967999999999996,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 5oz",
+        "listed_price_usd": 19.99,
+        "package_weight_lb": 0.3125,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-flat-iron-steak?offer=i83cdwqwxn3"
+      },
+      {
+        "product_id": "PX008",
+        "company_id": "C009",
+        "cut": "mixed bundle",
+        "product_name": "Ultra Wagyu Manhattan Cut New York Steak",
+        "list_usd_per_lb": 109.87428571428572,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 7oz",
+        "listed_price_usd": 48.07,
+        "package_weight_lb": 0.4375,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-manhattan-cut-new-york-steak?offer=iqvdnwabi6v"
+      },
+      {
+        "product_id": "PX009",
+        "company_id": "C009",
+        "cut": "Denver",
+        "product_name": "Wagyu Denver Steak",
+        "list_usd_per_lb": 90.64,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 6oz",
+        "listed_price_usd": 33.99,
+        "package_weight_lb": 0.375,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-denver-steak?offer=iy6jd0tqhu3"
+      },
+      {
+        "product_id": "PX010",
+        "company_id": "C009",
+        "cut": "strip",
+        "product_name": "Wagyu New York Strip End Cut Steak",
+        "list_usd_per_lb": 36.54857142857143,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 7oz",
+        "listed_price_usd": 15.99,
+        "package_weight_lb": 0.4375,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-new-york-strip-end-cut-steak?offer=ih9kwp30ncl"
+      },
+      {
+        "product_id": "PX011",
+        "company_id": "C009",
+        "cut": "tri-tip",
+        "product_name": "Wagyu Tri-Tip Roast",
+        "list_usd_per_lb": 45.0,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 1.5lb",
+        "listed_price_usd": 67.5,
+        "package_weight_lb": 1.5,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-tri-tip-roast?offer=ieo5jrzddtk"
+      },
+      {
+        "product_id": "PX012",
+        "company_id": "C009",
+        "cut": "bone-in rib steak",
+        "product_name": "Wagyu Bone-in Rib Steak",
+        "list_usd_per_lb": 72.792,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 20oz",
+        "listed_price_usd": 90.99,
+        "package_weight_lb": 1.25,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-bone-in-rib-steak?offer=i1qjxtiqf0w"
+      },
+      {
+        "product_id": "PX013",
+        "company_id": "C009",
+        "cut": "burger patties",
+        "product_name": "Wagyu Burger Patties 1/2 lb",
+        "list_usd_per_lb": 15.99,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 2 x 1lb",
+        "listed_price_usd": 31.98,
+        "package_weight_lb": 2,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-burger-patties?offer=iwqynadfc9f"
+      },
+      {
+        "product_id": "PX014",
+        "company_id": "C009",
+        "cut": "stew beef",
+        "product_name": "Wagyu Stew Beef Portions",
+        "list_usd_per_lb": 24.0,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 1lb",
+        "listed_price_usd": 24.0,
+        "package_weight_lb": 1.0,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-stew-beef-portions?offer=inkmsqtrgzx"
+      },
+      {
+        "product_id": "PX015",
+        "company_id": "C009",
+        "cut": "stir-fry beef",
+        "product_name": "Wagyu Beef Stir Fry",
+        "list_usd_per_lb": 35.99,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 1lb",
+        "listed_price_usd": 35.99,
+        "package_weight_lb": 1.0,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/wagyu-beef-stir-fry?offer=ioppgvdglzs"
+      },
+      {
+        "product_id": "PX016",
+        "company_id": "C009",
+        "cut": "mixed bundle",
+        "product_name": "Mishima Reserve American Wagyu Starter Kit",
+        "list_usd_per_lb": 31.61302325581395,
+        "comparison_eligibility": "stated_package_snapshot",
+        "weight_basis": "Published catalog package 5lb 6oz",
+        "listed_price_usd": 169.92,
+        "package_weight_lb": 5.375,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.crowdcow.com/products/mishima-american-wagyu-starter-kit?offer=iayxvafdyqr"
+      },
+      {
+        "product_id": "PX017",
+        "company_id": "C001",
+        "cut": "beef share",
+        "product_name": "Half Beef",
+        "list_usd_per_lb": 25.0,
+        "comparison_eligibility": "share_offer_only",
+        "weight_basis": "Estimated packaged-beef share; mixed assortment",
+        "listed_price_usd": 5000.0,
+        "package_weight_lb": 200.0,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/american-wagyu-half-beef"
+      },
+      {
+        "product_id": "PX018",
+        "company_id": "C001",
+        "cut": "beef share",
+        "product_name": "Quarter Beef",
+        "list_usd_per_lb": 26.5,
+        "comparison_eligibility": "share_offer_only",
+        "weight_basis": "Estimated packaged-beef share; mixed assortment",
+        "listed_price_usd": 2650.0,
+        "package_weight_lb": 100.0,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/american-wagyu-quarter-beef"
+      },
+      {
+        "product_id": "PX019",
+        "company_id": "C001",
+        "cut": "sirloin",
+        "product_name": "Butcher's Case | Baseball Steak",
+        "list_usd_per_lb": 37.5,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Approximately 10lb in original body",
+        "listed_price_usd": 375.0,
+        "package_weight_lb": 10.0,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/baseball-steak"
+      },
+      {
+        "product_id": "PX020",
+        "company_id": "C001",
+        "cut": "beef belly",
+        "product_name": "American Wagyu Beef Belly (Navel Plate)",
+        "list_usd_per_lb": 33.5,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Five approximately2lb slabs;10lb case",
+        "listed_price_usd": 335.0,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/beef-belly"
+      },
+      {
+        "product_id": "PX021",
+        "company_id": "C001",
+        "cut": "prime rib roast",
+        "product_name": "American Wagyu Boneless Prime Rib",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "range_only",
+        "weight_basis": "Published8-9lb range",
+        "listed_price_usd": 325.0,
+        "package_weight_lb": null,
+        "usd_per_lb_low": 36.111111111111114,
+        "usd_per_lb_high": 40.625,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/boneless-prime-rib"
+      },
+      {
+        "product_id": "PX022",
+        "company_id": "C001",
+        "cut": "Denver",
+        "product_name": "American Wagyu Denver Steak (Zabuton)",
+        "list_usd_per_lb": 44.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Ten16oz steaks;10lb case",
+        "listed_price_usd": 440.0,
+        "package_weight_lb": 10,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/denver-steak"
+      },
+      {
+        "product_id": "PX023",
+        "company_id": "C001",
+        "cut": "strip",
+        "product_name": "Butcher's Case | End Cut New York Strip",
+        "list_usd_per_lb": 52.5,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Approximately 10lb in original body",
+        "listed_price_usd": 525.0,
+        "package_weight_lb": 10.0,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/end-cut-ny"
+      },
+      {
+        "product_id": "PX024",
+        "company_id": "C001",
+        "cut": "mixed bundle",
+        "product_name": "The Estate",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "Package weight not established; no USD/lb",
+        "listed_price_usd": 865.0,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/the-estate-wagyu-bundle"
+      },
+      {
+        "product_id": "PX025",
+        "company_id": "C001",
+        "cut": "mixed bundle",
+        "product_name": "The Introduction",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "Package weight not established; no USD/lb",
+        "listed_price_usd": 285.0,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/the-introduction-wagyu-bundle"
+      },
+      {
+        "product_id": "PX026",
+        "company_id": "C001",
+        "cut": "mixed bundle",
+        "product_name": "The Legacy",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "Package weight not established; no USD/lb",
+        "listed_price_usd": 870.0,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/the-legacy-wagyu-bundle"
+      },
+      {
+        "product_id": "PX027",
+        "company_id": "C001",
+        "cut": "mixed bundle",
+        "product_name": "The Reserve",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "Package weight not established; no USD/lb",
+        "listed_price_usd": 525.0,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/the-reserve-wagyu-bundle"
+      },
+      {
+        "product_id": "PX028",
+        "company_id": "C001",
+        "cut": "mixed bundle",
+        "product_name": "The Signature",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "Package weight not established; no USD/lb",
+        "listed_price_usd": 345.0,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/the-signature-wagyu-bundle"
+      },
+      {
+        "product_id": "PX029",
+        "company_id": "C001",
+        "cut": "tomahawk",
+        "product_name": "American Wagyu Tomahawk",
+        "list_usd_per_lb": 72.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Approximately50oz in body",
+        "listed_price_usd": 225.0,
+        "package_weight_lb": 3.125,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/tomahawk"
+      },
+      {
+        "product_id": "PX030",
+        "company_id": "C001",
+        "cut": "beef bacon",
+        "product_name": "Wagyu Beef Bacon-10 Pack",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "Package weight not established; no USD/lb",
+        "listed_price_usd": 190.0,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/wagyu-beef-bacon-10-pack"
+      },
+      {
+        "product_id": "PX031",
+        "company_id": "C001",
+        "cut": "whole tenderloin",
+        "product_name": "American Wagyu Whole Tenderloin Roast",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "range_only",
+        "weight_basis": "Published4-5lb range",
+        "listed_price_usd": 380.0,
+        "package_weight_lb": null,
+        "usd_per_lb_low": 76.0,
+        "usd_per_lb_high": 95.0,
+        "product_url": "https://dizzycreekcraftbeef.com/products/product/whole-tenderloin-roast"
+      },
+      {
+        "product_id": "PX032",
+        "company_id": "C008",
+        "cut": "strip",
+        "product_name": "Rosewood Texas Wagyu New York Strip",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "range_only",
+        "weight_basis": "Approximate selected package; burger product48oz supersedes collection64oz",
+        "listed_price_usd": 169.95,
+        "package_weight_lb": null,
+        "usd_per_lb_low": 97.11428571428571,
+        "usd_per_lb_high": 113.3,
+        "product_url": "https://www.allenbrothers.com/products/rosewood-wagyu-boneless-strip-steak"
+      },
+      {
+        "product_id": "PX033",
+        "company_id": "C008",
+        "cut": "bavette",
+        "product_name": "Rosewood Texas Wagyu Bavette",
+        "list_usd_per_lb": 67.975,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Approximate selected package; burger product48oz supersedes collection64oz",
+        "listed_price_usd": 135.95,
+        "package_weight_lb": 2,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.allenbrothers.com/products/rosewood-wagyu-bavette"
+      },
+      {
+        "product_id": "PX034",
+        "company_id": "C008",
+        "cut": "short ribs",
+        "product_name": "Rosewood Texas Wagyu 3-Bone Plate Shortrib",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "range_only",
+        "weight_basis": "Approximate selected package; burger product48oz supersedes collection64oz",
+        "listed_price_usd": 154.95,
+        "package_weight_lb": null,
+        "usd_per_lb_low": 22.135714285714283,
+        "usd_per_lb_high": 30.99,
+        "product_url": "https://www.allenbrothers.com/products/rosewood-wagyu-plate-short-ribs"
+      },
+      {
+        "product_id": "PX035",
+        "company_id": "C008",
+        "cut": "burger patties",
+        "product_name": "Rosewood Texas Wagyu Blend Burger selected24x2oz",
+        "list_usd_per_lb": 23.316666666666666,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Approximate selected package; burger product48oz supersedes collection64oz",
+        "listed_price_usd": 69.95,
+        "package_weight_lb": 3,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.allenbrothers.com/products/wagyu-burgers"
+      },
+      {
+        "product_id": "PX036",
+        "company_id": "C008",
+        "cut": "flanken short ribs",
+        "product_name": "Rosewood Texas Wagyu Flanken Short Rib",
+        "list_usd_per_lb": 49.975,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Approximate selected package; burger product48oz supersedes collection64oz",
+        "listed_price_usd": 99.95,
+        "package_weight_lb": 2,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.allenbrothers.com/products/wagyu-short-ribs-flanken-cut"
+      },
+      {
+        "product_id": "PX037",
+        "company_id": "C008",
+        "cut": "ground beef",
+        "product_name": "Rosewood Texas Wagyu Blend Ground",
+        "list_usd_per_lb": 14.9875,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Approximate selected package; burger product48oz supersedes collection64oz",
+        "listed_price_usd": 59.95,
+        "package_weight_lb": 4,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://www.allenbrothers.com/products/texas-wagyu-blend-ground"
+      },
+      {
+        "product_id": "PX038",
+        "company_id": "C002",
+        "cut": "mixed bundle",
+        "product_name": "Steak & Chops: Wagyu Essentials",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "Four8oz Goldsirloins plus four7oz Kurobuta chops; not pure beef",
+        "listed_price_usd": 200,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/steak-chops-wagyu-essentials"
+      },
+      {
+        "product_id": "PX039",
+        "company_id": "C002",
+        "cut": "mixed bundle",
+        "product_name": "Surf & Turf: Wagyu Essentials",
+        "list_usd_per_lb": null,
+        "comparison_eligibility": "excluded",
+        "weight_basis": "Two8ozGold ribeye filets plus two6-7oz lobster tails; not pure beef",
+        "listed_price_usd": 196,
+        "package_weight_lb": null,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/surf-turf-wagyu-essentials"
+      },
+      {
+        "product_id": "PX040",
+        "company_id": "C002",
+        "cut": "mixed bundle",
+        "product_name": "Ground Beef: Wagyu Essentials",
+        "list_usd_per_lb": 14.0,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Twelve1lb75/25packs; base bundle price before conditional4free-steak landing incentive",
+        "listed_price_usd": 168,
+        "package_weight_lb": 12,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/ground-beef-wagyu-essentials"
+      },
+      {
+        "product_id": "PX041",
+        "company_id": "C002",
+        "cut": "mixed bundle",
+        "product_name": "Steak Collection: Wagyu Essentials",
+        "list_usd_per_lb": 82.28571428571429,
+        "comparison_eligibility": "indicative_only",
+        "weight_basis": "Two6ozBlack ribeye filets plus two8ozBlack sirloins; base bundle, no allocated bonus weight",
+        "listed_price_usd": 144,
+        "package_weight_lb": 1.75,
+        "usd_per_lb_low": null,
+        "usd_per_lb_high": null,
+        "product_url": "https://snakeriverfarms.com/products/steak-collection-wagyu-essentials"
+      }
+    ],
+    "p2_restaurant_prospects": [
+      {
+        "prospect_id": "R201",
+        "restaurant_name": "677 Prime",
+        "location": "Albany, NY",
+        "relevant_dish": "Wagyu NY strip, 12 oz",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R202",
+        "restaurant_name": "Salt & Char",
+        "location": "Saratoga Springs, NY",
+        "relevant_dish": "7 oz Wagyu Top Cap",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R203",
+        "restaurant_name": "black & blue Steak and Crab",
+        "location": "Albany, NY",
+        "relevant_dish": "Wagyu meatballs",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R204",
+        "restaurant_name": "Morrissey's Lounge & Bistro",
+        "location": "Saratoga Springs, NY",
+        "relevant_dish": "Dry-Aged Smash Burger",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R205",
+        "restaurant_name": "Hudson House River Inn",
+        "location": "Cold Spring, NY",
+        "relevant_dish": "Filet Mignon, 8 oz",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R206",
+        "restaurant_name": "City Winery Hudson Valley",
+        "location": "Montgomery, NY",
+        "relevant_dish": "Burger & Barrel Night",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R207",
+        "restaurant_name": "Red Hat on the River",
+        "location": "Irvington, NY",
+        "relevant_dish": "Hanger Steak Frites",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R208",
+        "restaurant_name": "Goosefeather",
+        "location": "Tarrytown, NY",
+        "relevant_dish": "Black Pepper Beef",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R209",
+        "restaurant_name": "Benjamin Steakhouse Westchester",
+        "location": "White Plains, NY",
+        "relevant_dish": "Weekend lunch prix fixe: NY sirloin",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R210",
+        "restaurant_name": "Keens Steakhouse",
+        "location": "New York, NY",
+        "relevant_dish": "Prime Sirloin Steak Sandwich, 8 oz",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R211",
+        "restaurant_name": "Gallaghers Steakhouse NYC",
+        "location": "New York, NY",
+        "relevant_dish": "Gallaghers House Blend Burger",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R212",
+        "restaurant_name": "Quality Meats",
+        "location": "New York, NY",
+        "relevant_dish": "Bacon & Blue Burger",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R213",
+        "restaurant_name": "Salt + Charcoal",
+        "location": "Brooklyn, NY",
+        "relevant_dish": "30 Day Dry-Aged New York Strip Steak, 14 oz",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R214",
+        "restaurant_name": "Rails Steakhouse",
+        "location": "Towaco, NJ",
+        "relevant_dish": "Wagyu beef sliders",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R215",
+        "restaurant_name": "River Palm Terrace",
+        "location": "Edgewater, NJ",
+        "relevant_dish": "Prime Butcher Cut Filet Mignon, 12 oz",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R216",
+        "restaurant_name": "Oceanos Oyster Bar & Sea Grill",
+        "location": "Fair Lawn, NJ",
+        "relevant_dish": "10 oz Prime Filet Mignon",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R217",
+        "restaurant_name": "Bottagra",
+        "location": "Hawthorne, NJ",
+        "relevant_dish": "Skirt steak",
+        "qualification_gate": "Review required"
+      },
+      {
+        "prospect_id": "R218",
+        "restaurant_name": "The Brownstone",
+        "location": "Paterson, NJ",
+        "relevant_dish": "Signature served-dinner package: braised beef short rib",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R219",
+        "restaurant_name": "Giuseppe Ristorante",
+        "location": "North Haledon, NJ",
+        "relevant_dish": "Wagyu Burger 8 oz",
+        "qualification_gate": "Source-supported menu fit"
+      },
+      {
+        "prospect_id": "R220",
+        "restaurant_name": "The Shepherd & the Knucklehead",
+        "location": "Hoboken, NJ",
+        "relevant_dish": "Philly Cheeseburger Spring Rolls",
+        "qualification_gate": "Source-supported menu fit"
+      }
+    ],
+    "p2_distribution_network": [
+      {
+        "company_id": "C012",
+        "company_name": "Japan Premium Beef",
+        "published_products": "Domestic Washugyu and Japanese A5",
+        "published_service": "Wholesale inquiry; Bronx facility",
+        "source_url": "https://japanpremiumbeef.com/"
+      },
+      {
+        "company_id": "C013",
+        "company_name": "Tomoe Food Services",
+        "published_products": "Hybrid and Japanese Wagyu; chuck roll, short rib, sirloin",
+        "published_service": "Publishes5days Manhattan,3Queens/Brooklyn,2NJ delivery; postcode/account eligibility to confirm",
+        "source_url": "https://www.tomoefoodservices.com/"
+      },
+      {
+        "company_id": "C014",
+        "company_name": "New York Prime Beef",
+        "published_products": "Prime and Wagyu; burger/secondary formats visible",
+        "published_service": "Wholesale program; NY metro, plus retail shipping to NY/NJ/CT",
+        "source_url": "https://newyorkprimebeef.com/pages/wholesale-program"
+      },
+      {
+        "company_id": "C015",
+        "company_name": "Lobel's of New York",
+        "published_products": "American Wagyu, burgers and braising cuts",
+        "published_service": "Retail specialist; FAQ explicitly excludes restaurant/foodservice supply",
+        "source_url": "https://www.lobels.com/pages/faq"
+      },
+      {
+        "company_id": "C016",
+        "company_name": "Piccinini Bros",
+        "published_products": "Domestic Wagyu SRF supplier listing and chef recipes",
+        "published_service": "Publishes daily refrigerated Manhattan/Brooklyn/Queens/Bronx/Westchester/LongIsland(Hamptons) delivery; wholesale account eligibility to confirm",
+        "source_url": "https://www.piccininibros.com/"
+      },
+      {
+        "company_id": "C017",
+        "company_name": "Paisanos Provisions",
+        "published_products": "Japanese Wagyu and broad meat assortment",
+        "published_service": "Brooklyn wholesale butcher; customer application",
+        "source_url": "https://www.paisanosprovisions.com/"
+      },
+      {
+        "company_id": "C018",
+        "company_name": "Master Purveyors",
+        "published_products": "Three burger blends: Original, Short Rib, Dry Age",
+        "published_service": "NY restaurants/hotels and nationwide retail shipping",
+        "source_url": "https://www.masterpurveyors.com/"
+      },
+      {
+        "company_id": "C019",
+        "company_name": "Farmingdale Meat Market / Main Street Wholesale Meats",
+        "published_products": "1946 burger blend 12 lb retail case; broad beef",
+        "published_service": "Local retail delivery and nationwide shipping; wholesale operator retained from Phase1",
+        "source_url": "https://farmingdalemeatmarket.com/"
+      },
+      {
+        "company_id": "C020",
+        "company_name": "Catskill Farm & Livestock Co.",
+        "published_products": "Company-reported grass-fed Wagyu cross",
+        "published_service": "Andes farm; where-to-buy page; delivery territory unconfirmed",
+        "source_url": "https://www.catskillfarm.com/"
+      },
+      {
+        "company_id": "C021",
+        "company_name": "Adventure in Food Trading",
+        "published_products": "2023 catalog had Wagyu ground/hotdogs; current stocking unverified",
+        "published_service": "Albany/Capital Region distributor; current Cut+Dry catalog restricted",
+        "source_url": "https://www.adventureinfood.com/"
+      },
+      {
+        "company_id": "C022",
+        "company_name": "Pat LaFrieda Meat Purveyors",
+        "published_products": "Beef and chef programs; exact custom Wagyu spec requires qualification",
+        "published_service": "Foodservice chef-supply link; home delivery separate",
+        "source_url": "https://www.lafrieda.com/"
+      },
+      {
+        "company_id": "C023",
+        "company_name": "DeBragga",
+        "published_products": "Imperial American Wagyu relationship retained from Phase1",
+        "published_service": "NY/NJ-origin specialist with online retail; wholesale territory unconfirmed",
+        "source_url": "https://www.debragga.com/"
+      },
+      {
+        "company_id": "C024",
+        "company_name": "D'Artagnan",
+        "published_products": "Premium beef, Wagyu and broad specialty proteins",
+        "published_service": "DTC and foodservice brand; precise local truck routes unconfirmed",
+        "source_url": "https://www.dartagnan.com/"
+      },
+      {
+        "company_id": "C025",
+        "company_name": "Fossil Farms",
+        "published_products": "Wholesale restaurants, hospitality, retail and distributors; Wagyu/specialty-protein inquiry",
+        "published_service": "Published NYC, NJ, CT, NE Pennsylvania, Down State, Hudson Valley and Catskills service; beyond-metro shipping separate",
+        "source_url": "https://www.fossilfarms.com/pages/wholesale-inquiry"
+      },
+      {
+        "company_id": "C026",
+        "company_name": "Marx Foodservice",
+        "published_products": "Wholesale specialty sourcing for restaurants/retailers; chef-ready cuts and Wagyu",
+        "published_service": "NY tri-state van service; national FedEx/LTL separate",
+        "source_url": "https://marxfoodservice.com/wholesale/"
+      },
+      {
+        "company_id": "C027",
+        "company_name": "Rastelli Foods Group",
+        "published_products": "Broad premium proteins; no current Wagyu SKU assumed",
+        "published_service": "Foodservice, retail, ecommerce, export divisions; precise regional routes unconfirmed",
+        "source_url": "https://rastellifoodsgroup.com/"
+      },
+      {
+        "company_id": "C028",
+        "company_name": "Korean Butchery",
+        "published_products": "American Wagyu BBQ cuts; retail focus, wholesale unconfirmed",
+        "published_service": "Bergen local delivery; other eligible areas require postcode confirmation",
+        "source_url": "https://koreanbutchery.com/"
+      },
+      {
+        "company_id": "C029",
+        "company_name": "Performance Foodservice Metro NY",
+        "published_products": "Broadline restaurant distribution; Wagyu spec unverified",
+        "published_service": "Metro NY service publishes NY/NJ/CT/PA coverage; exact stop eligibility unconfirmed",
+        "source_url": "https://performancefoodservice.com/our-locations/metro-ny/"
+      }
+    ],
+    "p2_website_measurements": [
+      {
+        "company_id": "C001",
+        "run_number": 1,
+        "performance_score": 78.0
+      },
+      {
+        "company_id": "C001",
+        "run_number": 2,
+        "performance_score": 52.0
+      },
+      {
+        "company_id": "C002",
+        "run_number": 1,
+        "performance_score": 53.0
+      },
+      {
+        "company_id": "C002",
+        "run_number": 2,
+        "performance_score": 56.99999999999999
+      },
+      {
+        "company_id": "C003",
+        "run_number": 1,
+        "performance_score": 52.0
+      },
+      {
+        "company_id": "C003",
+        "run_number": 2,
+        "performance_score": 61.0
+      },
+      {
+        "company_id": "C004",
+        "run_number": 1,
+        "performance_score": 55.00000000000001
+      },
+      {
+        "company_id": "C004",
+        "run_number": 2,
+        "performance_score": 55.00000000000001
+      },
+      {
+        "company_id": "C005",
+        "run_number": 1,
+        "performance_score": 52.0
+      },
+      {
+        "company_id": "C005",
+        "run_number": 2,
+        "performance_score": 42.0
+      },
+      {
+        "company_id": "C006",
+        "run_number": 1,
+        "performance_score": 47.0
+      },
+      {
+        "company_id": "C006",
+        "run_number": 2,
+        "performance_score": 27.0
+      },
+      {
+        "company_id": "C007",
+        "run_number": 1,
+        "performance_score": 45.0
+      },
+      {
+        "company_id": "C007",
+        "run_number": 2,
+        "performance_score": 43.0
+      },
+      {
+        "company_id": "C008",
+        "run_number": 1,
+        "performance_score": 53.0
+      },
+      {
+        "company_id": "C008",
+        "run_number": 2,
+        "performance_score": 48.0
+      },
+      {
+        "company_id": "C009",
+        "run_number": 1,
+        "performance_score": 46.0
+      },
+      {
+        "company_id": "C009",
+        "run_number": 2,
+        "performance_score": 51.0
+      },
+      {
+        "company_id": "C010",
+        "run_number": 1,
+        "performance_score": 37.0
+      },
+      {
+        "company_id": "C010",
+        "run_number": 2,
+        "performance_score": 53.0
+      },
+      {
+        "company_id": "C011",
+        "run_number": 1,
+        "performance_score": 40.0
+      },
+      {
+        "company_id": "C011",
+        "run_number": 2,
+        "performance_score": 42.0
+      }
+    ],
+    "p3a_equipment_suppliers": [
+      {
+        "equipment_id": "FE301",
+        "model": "GDM-10F-HC~TSL01",
+        "hardware_usd": 3977.25,
+        "monthly_flat_usd": null,
+        "platform_rate": null,
+        "platform_min_usd": null,
+        "platform_max_usd": null,
+        "channel_model": "Partner-hosted branded freezer",
+        "qualification": "Matching independent retailer price observed; advertised free shipping is subject to delivery terms. No payment system, wrap, site work, alarm response or host agreement included. Fees are not applicable to bare hardware, but host POS terms remain unknown.",
+        "source_url": "https://www.gofoodservice.com/p/true-gdm-10f-hctsl01"
+      },
+      {
+        "equipment_id": "FE302",
+        "model": "U2 Freeze US",
+        "hardware_usd": 3999,
+        "monthly_flat_usd": null,
+        "platform_rate": null,
+        "platform_min_usd": null,
+        "platform_max_usd": null,
+        "channel_model": "Smart freezer",
+        "qualification": "Supplier lists $4,299 equipment plus first-unit standard shipping; SaaS, processing and site costs quote-only. Temperature range alone does not establish validated loaded-pack performance or US site approval.",
+        "source_url": "https://maychivending.com/products/u2-freeze-us"
+      },
+      {
+        "equipment_id": "FE303",
+        "model": "Freezer 550",
+        "hardware_usd": 4699,
+        "monthly_flat_usd": null,
+        "platform_rate": null,
+        "platform_min_usd": null,
+        "platform_max_usd": null,
+        "channel_model": "Smart freezer",
+        "qualification": "Dealer hardware and standard shipping total $4,899 before tax/site costs. Dealer-specific ongoing fees not established; do not import a different HAHA reseller’s fee schedule. Warranty text varies between parts/remote support and parts/labor; clarify contract.",
+        "source_url": "https://aivends.com/products/haha-freezer-550-ai-smart-freezer-vending"
+      },
+      {
+        "equipment_id": "FE304",
+        "model": "Spectra Launch Frozen with WeVend",
+        "hardware_usd": 6195,
+        "monthly_flat_usd": 64.95,
+        "platform_rate": 0,
+        "platform_min_usd": 0,
+        "platform_max_usd": 0,
+        "channel_model": "Smart freezer",
+        "qualification": "WeVend configuration lists $64.95/month and 5.75% plus $0.05 True AI fee per transaction. Other configurations may differ. Vendor recognition and sales claims are not independently tested.",
+        "source_url": "https://evending.com/collections/all/products/usi-spectra-launch-frozen-ai-smart-cooler"
+      },
+      {
+        "equipment_id": "FE305",
+        "model": "RFID Smart Freezer",
+        "hardware_usd": 8000,
+        "monthly_flat_usd": 75,
+        "platform_rate": 0,
+        "platform_min_usd": 0,
+        "platform_max_usd": 0,
+        "channel_model": "Smart freezer",
+        "qualification": "Published freezer price differs from $7,500 fridge. $75/month, $0.25/transaction plus unspecified merchant fees, and $0.18/RFID tag. Repacking/tagging labor and frozen-tag adhesion require testing.",
+        "source_url": "https://redyref.com/smart-fresh-food-fridge-vending-machine/"
+      },
+      {
+        "equipment_id": "FE306",
+        "model": "PicoFreezer Vision",
+        "hardware_usd": 11600,
+        "monthly_flat_usd": 10,
+        "platform_rate": 0.075,
+        "platform_min_usd": 75,
+        "platform_max_usd": 175,
+        "channel_model": "Smart freezer",
+        "qualification": "Opened page price $11,600 supersedes stale $10,600 search snippet. Monthly platform charge 7.5% of sales, $75 minimum/$175 maximum, plus $10 connectivity and 5.95% processing. SMARTLOCK certification is supplier-reported, not site approval.",
+        "source_url": "https://evending.com/products/365-retail-markets-picofreezer-vision-ai-smart-cooler"
+      },
+      {
+        "equipment_id": "FE307",
+        "model": "Evoke Frozen Food",
+        "hardware_usd": null,
+        "monthly_flat_usd": null,
+        "platform_rate": null,
+        "platform_min_usd": null,
+        "platform_max_usd": null,
+        "channel_model": "Automated vending machine",
+        "qualification": "Quote-only listing. Mechanical delivery requires frozen-pack size, seam, jam and impact tests. Do not equate chilled AMS equipment with frozen storage.",
+        "source_url": "https://www.vendingsvs.com/equipment/usi-evoke-frozen-food"
+      },
+      {
+        "equipment_id": "FE308",
+        "model": "Farm vending / self-service farm shop integration",
+        "hardware_usd": null,
+        "monthly_flat_usd": null,
+        "platform_rate": null,
+        "platform_min_usd": null,
+        "platform_max_usd": null,
+        "channel_model": "Standalone retail pod",
+        "qualification": "International design reference, not a confirmed US turnkey pod supplier or quotation. Container, foundation, utilities, weather protection, accessibility, permits and service must be separately scoped.",
+        "source_url": "https://www.eemvending.co.uk/"
+      }
+    ],
+    "p3a_implementation_cases": [
+      {
+        "case_id": "FC301",
+        "operator": "McLean Beef",
+        "location": "York, Nebraska, USA",
+        "channel_model": "Store foyer vending",
+        "status": "Advertised operating",
+        "commercial_lesson": "Existing processing/store infrastructure can support replenishment; no machine-level profit disclosed.",
+        "qualification": "Independent local reporting supports installation and foyer access; not current profitability. Existing processing/store infrastructure can support replenishment; no machine-level profit disclosed.",
+        "source_url": "https://mcleanbeef.com/"
+      },
+      {
+        "case_id": "FC302",
+        "operator": "1931 Legacy Ranch",
+        "location": "Ada, Oklahoma, USA",
+        "channel_model": "Store foyer vending",
+        "status": "Reported implementation",
+        "commercial_lesson": "Demand and processing cadence must be coordinated; reported stockouts are not a sales forecast.",
+        "qualification": "Same publisher magazine and web story, not independent corroboration. Demand and processing cadence must be coordinated; reported stockouts are not a sales forecast.",
+        "source_url": "https://www.okfarmbureau.org/beef-on-demand/"
+      },
+      {
+        "case_id": "FC303",
+        "operator": "Dreamy 280",
+        "location": "Blue Mounds, Wisconsin, USA",
+        "channel_model": "On-farm frozen vending",
+        "status": "Advertised operating",
+        "commercial_lesson": "Frozen take-home products are a closer product-handling analogy than prepared-meal vending.",
+        "qualification": "Independent local reporting supports frozen-vending implementation; no audited returns. Frozen take-home products are a closer product-handling analogy than prepared-meal vending. Operator address 2790 differs from 2792 in the 2024 newspaper; current operator address retained, not independently corroborated.",
+        "source_url": "https://dreamy280.com/meat-vending-machine"
+      },
+      {
+        "case_id": "FC304",
+        "operator": "RJ’s Meats",
+        "location": "Hudson, Wisconsin, USA",
+        "channel_model": "Butcher-adjacent vending",
+        "status": "Historical implementation; current vending unconfirmed",
+        "commercial_lesson": "Historical installations demonstrate package handling, not current availability or supplier economics.",
+        "qualification": "Two publications reviewed for different facts; current machine operation not independently established. Historical installations demonstrate package handling, not current availability or supplier economics. Historical Farm Show text available as saved search excerpt; direct full-page access blocked. Current site does not confirm vending.",
+        "source_url": "https://www.farmshow.com/a_article.php?aid=34334"
+      },
+      {
+        "case_id": "FC305",
+        "operator": "Green Grass Cattle Company",
+        "location": "Kansas City, Missouri, USA",
+        "channel_model": "Partner coffeehouse placement",
+        "status": "Historical implementation; current vending unconfirmed",
+        "commercial_lesson": "A complementary host can supply discovery; chilled beef handling is not a frozen-machine specification.",
+        "qualification": "Operator acknowledgement plus independent-origin Startland reporting syndicated by KCUR; do not count syndication as two independent reports. A complementary host can supply discovery; chilled beef handling is not a frozen-machine specification.",
+        "source_url": "https://www.kcur.org/2023-02-04/front-range-coffee-green-grass-beef-weston-missouri-waldo-kansas-city-vending-machine"
+      },
+      {
+        "case_id": "FC306",
+        "operator": "2383 Farms",
+        "location": "Albion, Nebraska, USA",
+        "channel_model": "Community vending",
+        "status": "Reported 2026 launch",
+        "commercial_lesson": "Ground and patties have a real implementation precedent; no demand or profit metric transfers to Dizzy Creek.",
+        "qualification": "Trade report relies on Norfolk Daily News; operator home page establishes the farm but does not independently confirm the machine. Ground and patties have a real implementation precedent; no demand or profit metric transfers to Dizzy Creek.",
+        "source_url": "https://www.vendingtimes.com/news/beef-on-demand-nebraska-farm-debuts-247-vending-machine/"
+      },
+      {
+        "case_id": "FC307",
+        "operator": "Applestone Meat Company",
+        "location": "Stone Ridge, Hudson and Eastchester, New York, USA",
+        "channel_model": "Dedicated vending retail stores",
+        "status": "Retail locations closed in 2021",
+        "commercial_lesson": "A NY precedent warns against assuming reduced checkout labor solves whole-business operating costs.",
+        "qualification": "Two editorial publications support closure. Current original site points to technology business; machine technology was not proved the cause of closure. A NY precedent warns against assuming reduced checkout labor solves whole-business operating costs.",
+        "source_url": "https://patch.com/new-york/bronxville/meat-vending-machine-company-closes-retail-locations"
+      },
+      {
+        "case_id": "FC308",
+        "operator": "Marfa Meats",
+        "location": "Marfa, Texas, USA",
+        "channel_model": "Off-site vending plus processor",
+        "status": "Processor closure reported January 2023; machine outcome unconfirmed",
+        "commercial_lesson": "Treat this as a supply-business discontinuation; no evidence attributes failure specifically to vending.",
+        "qualification": "Different editorial sources establish placement and later processor closure, not two corroborations of a specific machine shutdown. Treat this as a supply-business discontinuation; no evidence attributes failure specifically to vending. Historical placement available as saved travel-search excerpt; direct full-page access blocked. Processor closure is supported by full investigation text.",
+        "source_url": "https://www.fodors.com/news/photos/meat-vending-machines-in-the-united-states"
+      },
+      {
+        "case_id": "FC309",
+        "operator": "New Sheepfold Farm",
+        "location": "North York Moors, UK",
+        "channel_model": "Farm-building vending",
+        "status": "Public authority describes operating installation",
+        "commercial_lesson": "Access hours can be deliberately bounded; whole-animal education can support less familiar cuts.",
+        "qualification": "Same authority feature and grant case study, not independent corroboration. Access hours can be deliberately bounded; whole-animal education can support less familiar cuts.",
+        "source_url": "https://www.northyorkmoors.org.uk/taste-of-the-north-york-moors/food-producers/new-sheepfold-farm"
+      },
+      {
+        "case_id": "FC310",
+        "operator": "Ivelle Farm",
+        "location": "Cranleigh, Surrey, UK",
+        "channel_model": "Shipping-container shop with freezer and vending",
+        "status": "Funded project announced May 2026; opening not verified",
+        "commercial_lesson": "The pod includes enclosure and site works; no published turnkey US price or achieved return.",
+        "qualification": "Secondary summary points to the same council story; no independent confirmation of completed launch. The pod includes enclosure and site works; no published turnkey US price or achieved return.",
+        "source_url": "https://www.businesssurrey.co.uk/meat-vending-machine-coming-to-surrey-farm-thanks-to-economic-growth-fund/"
+      }
+    ],
+    "p3a_location_opportunities": [
+      {
+        "location_id": "FL301",
+        "site_name": "Abma’s Farm",
+        "state": "NJ",
+        "region": "Bergen",
+        "site_type": "Farm market",
+        "commercial_gate": "Screen sourcing policy and competing meat brands first; retail checkout model before after-hours access",
+        "source_url": "https://www.abmasfarm.com/hours-of-operation/"
+      },
+      {
+        "location_id": "FL302",
+        "site_name": "Demarest Farms",
+        "state": "NJ",
+        "region": "Bergen",
+        "site_type": "Farm market",
+        "commercial_gate": "Seasonality, event circulation, existing supplier commitments and local plan approval unknown",
+        "source_url": "https://demarestfarms.com/contact-us/"
+      },
+      {
+        "location_id": "FL303",
+        "site_name": "Dreyer Farms",
+        "state": "NJ",
+        "region": "Union",
+        "site_type": "Farm market",
+        "commercial_gate": "Outside initial Bergen-Passaic cluster; verify operating season, cold storage, host interest and route cost",
+        "source_url": "https://dreyerfarms.com/"
+      },
+      {
+        "location_id": "FL304",
+        "site_name": "Harvest Moon Farm and Orchard",
+        "state": "NY",
+        "region": "Westchester",
+        "site_type": "Farm market",
+        "commercial_gate": "Ticketed-event access and sourcing conflicts must be resolved; directory is farm-submitted, not independent validation",
+        "source_url": "https://harvestmoonfarmandorchard.com/contact-us"
+      },
+      {
+        "location_id": "FL305",
+        "site_name": "Hemlock Hill Farm",
+        "state": "NY",
+        "region": "Westchester",
+        "site_type": "Farm market",
+        "commercial_gate": "Direct meat competitor; useful benchmark, lower-priority prospective host",
+        "source_url": "https://www.hemlockhillfarm.com/"
+      },
+      {
+        "location_id": "FL306",
+        "site_name": "Secor Farms",
+        "state": "NJ",
+        "region": "Bergen",
+        "site_type": "Farm market",
+        "commercial_gate": "Directory/chamber addresses conflict with operator; use current visitor address provisionally. Seasonal stop-start and food assortment need review",
+        "source_url": "https://www.secorfarms.com/"
+      },
+      {
+        "location_id": "FL307",
+        "site_name": "Smoker Guru / Bourbon BBQ Supply",
+        "state": "NJ",
+        "region": "Passaic",
+        "site_type": "BBQ showroom",
+        "commercial_gate": "Not an established food-retail host; appointments limit impulse access and licensing/cold chain are unknown",
+        "source_url": "https://smokerguru.com/pages/about-best-bbq-store-online"
+      },
+      {
+        "location_id": "FL308",
+        "site_name": "Ramsey Outdoor",
+        "state": "NJ",
+        "region": "Bergen",
+        "site_type": "Outdoor retailer",
+        "commercial_gate": "Cooking interest is a hypothesis; meat permissions, food license, host interest and available circuit unverified",
+        "source_url": "https://ramseyoutdoor.com/pages/find-a-store"
+      }
+    ],
+    "growth_roadmap": [
+      {
+        "period": "Days1-30"
+      },
+      {
+        "period": "Days31-60"
+      },
+      {
+        "period": "Days61-90"
+      }
+    ],
+    "evidence_index": [
+      {
+        "evidence_key": "O-C001",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-C002",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "O-C003",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "O-C004",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "O-C005",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "O-C006",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "O-C007",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "O-C008",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "O-C009",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "O-C010",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "O-C011",
+        "source_url": "https://creekstonefarms.com/irodori-wagyu/"
+      },
+      {
+        "evidence_key": "O-C012",
+        "source_url": "https://japanpremiumbeef.com/"
+      },
+      {
+        "evidence_key": "O-C013",
+        "source_url": "https://www.tomoefoodservices.com/"
+      },
+      {
+        "evidence_key": "O-C014",
+        "source_url": "https://newyorkprimebeef.com/pages/wholesale-program"
+      },
+      {
+        "evidence_key": "O-C015",
+        "source_url": "https://www.lobels.com/pages/faq"
+      },
+      {
+        "evidence_key": "O-C016",
+        "source_url": "https://www.piccininibros.com/pages/our-farms"
+      },
+      {
+        "evidence_key": "O-C017",
+        "source_url": "https://www.paisanosprovisions.com/products/wagyu"
+      },
+      {
+        "evidence_key": "O-C018",
+        "source_url": "https://www.masterpurveyors.com/pages/contact-us"
+      },
+      {
+        "evidence_key": "O-C019",
+        "source_url": "https://farmingdalemeatmarket.com/pages/wholesale"
+      },
+      {
+        "evidence_key": "O-C020",
+        "source_url": "https://www.catskillfarm.com/"
+      },
+      {
+        "evidence_key": "O-C021",
+        "source_url": "https://www.adventureinfood.com/"
+      },
+      {
+        "evidence_key": "O-C022",
+        "source_url": "https://www.lafrieda.com/pages/about-us"
+      },
+      {
+        "evidence_key": "O-C023",
+        "source_url": "https://www.debragga.com/"
+      },
+      {
+        "evidence_key": "O-C024",
+        "source_url": "https://www.dartagnan.com/general/frequently-asked-questions.html/"
+      },
+      {
+        "evidence_key": "O-C025",
+        "source_url": "https://www.fossilfarms.com/pages/wholesale-inquiry"
+      },
+      {
+        "evidence_key": "O-C026",
+        "source_url": "https://marxfoodservice.com/new-jersey-delivery-area/"
+      },
+      {
+        "evidence_key": "O-C027",
+        "source_url": "https://rastellifoodsgroup.com/"
+      },
+      {
+        "evidence_key": "O-C028",
+        "source_url": "https://koreanbutchery.com/"
+      },
+      {
+        "evidence_key": "O-C029",
+        "source_url": "https://performancefoodservice.com/our-locations/metro-ny/"
+      },
+      {
+        "evidence_key": "O-C030",
+        "source_url": "https://www.kuroamericanwagyu.com/"
+      },
+      {
+        "evidence_key": "O-C031",
+        "source_url": "https://www.wagyu-x.com/"
+      },
+      {
+        "evidence_key": "O-C032",
+        "source_url": "https://eurousa.com/products/red-top-farms/"
+      },
+      {
+        "evidence_key": "O-C033",
+        "source_url": "https://sakurawagyufarms.com/"
+      },
+      {
+        "evidence_key": "O-C034",
+        "source_url": "https://www.washugyu.com/"
+      },
+      {
+        "evidence_key": "O-C035",
+        "source_url": "https://www.wagyumasterusa.com/"
+      },
+      {
+        "evidence_key": "O-B001",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-B002",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-B003",
+        "source_url": "https://dizzycreekcraftbeef.com/corporate-gifting"
+      },
+      {
+        "evidence_key": "O-B004",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-B005",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-B006",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-B007",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-B008",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-B009",
+        "source_url": "https://dizzycreekcraftbeef.com/policies/shipping-policy"
+      },
+      {
+        "evidence_key": "O-B010",
+        "source_url": "https://dizzycreekcraftbeef.com/policies/shipping-policy"
+      },
+      {
+        "evidence_key": "O-B011",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-B012",
+        "source_url": "https://dizzycreekcraftbeef.com/corporate-gifting"
+      },
+      {
+        "evidence_key": "O-B013",
+        "source_url": "https://dizzycreekcraftbeef.com/post/why-buy-beef-direct-from-the-ranch"
+      },
+      {
+        "evidence_key": "O-B014",
+        "source_url": "https://www.nebeef.org/resources/beef-from-nebraska"
+      },
+      {
+        "evidence_key": "O-M001",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-M002",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-M003",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-M004",
+        "source_url": "https://straitsresearch.com/report/wagyu-beef-market/united-states"
+      },
+      {
+        "evidence_key": "O-M005",
+        "source_url": "https://straitsresearch.com/report/wagyu-beef-market/united-states"
+      },
+      {
+        "evidence_key": "O-M006",
+        "source_url": "https://www.abc.net.au/news/2024-05-30/australian-wagyu-looks-to-american-market/103907518"
+      },
+      {
+        "evidence_key": "O-L001",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-L002",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-L003",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-L004",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-L005",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-L006",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-L007",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-L008",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-L009",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-L010",
+        "source_url": "https://s3.us-east-1.amazonaws.com/assets.wagyu.org/Shane-Lindsay.pdf"
+      },
+      {
+        "evidence_key": "O-P001",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-P002",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-P003",
+        "source_url": "https://dizzycreekcraftbeef.com/post/why-buy-beef-direct-from-the-ranch"
+      },
+      {
+        "evidence_key": "O-P004",
+        "source_url": "https://www.piccininibros.com/pages/our-farms"
+      },
+      {
+        "evidence_key": "O-P005",
+        "source_url": "https://www.baldorfood.com/uploaded/files/Point%20of%20Sale/2019/PFD%20V2.pdf"
+      },
+      {
+        "evidence_key": "O-P006",
+        "source_url": "https://imperialwagyubeef.com/foodservice/"
+      },
+      {
+        "evidence_key": "O-P007",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "O-P008",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "O-P009",
+        "source_url": "https://www.washugyu.com/"
+      },
+      {
+        "evidence_key": "CM201",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "CM202",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "CM203",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "CM204",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "CM205",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "CM206",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "CM207",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "CM208",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "CM209",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "CM210",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "CM211",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "P201",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/ribeye-case"
+      },
+      {
+        "evidence_key": "P202",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/filet-case"
+      },
+      {
+        "evidence_key": "P203",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/chuck-roast-case"
+      },
+      {
+        "evidence_key": "P204",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/burger-patties"
+      },
+      {
+        "evidence_key": "P205",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/new-york-case"
+      },
+      {
+        "evidence_key": "P206",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/picanha"
+      },
+      {
+        "evidence_key": "P207",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/wagyu-ground-beef-10lb-bundle"
+      },
+      {
+        "evidence_key": "P208",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/american-wagyu-brisket"
+      },
+      {
+        "evidence_key": "P209",
+        "source_url": "https://snakeriverfarms.com/products/american-wagyu-ground-beef-brick-pack"
+      },
+      {
+        "evidence_key": "P210",
+        "source_url": "https://snakeriverfarms.com/products/ribeye-steak"
+      },
+      {
+        "evidence_key": "P211",
+        "source_url": "https://snakeriverfarms.com/products/srf-filet-mignon-stk"
+      },
+      {
+        "evidence_key": "P212",
+        "source_url": "https://kccattlecompany.com/products/wagyu-ground-beef-box"
+      },
+      {
+        "evidence_key": "P213",
+        "source_url": "https://kccattlecompany.com/products/wagyu-chuck-roast-box"
+      },
+      {
+        "evidence_key": "P214",
+        "source_url": "https://kccattlecompany.com/products/wagyu-beef-ribeye"
+      },
+      {
+        "evidence_key": "P215",
+        "source_url": "https://heartbrandbeef.com/collections/frontpage/products/ribeye"
+      },
+      {
+        "evidence_key": "P216",
+        "source_url": "https://www.allenbrothers.com/products/rosewood-wagyu-tenderloin-filet"
+      },
+      {
+        "evidence_key": "P217",
+        "source_url": "https://www.allenbrothers.com/products/rosewood-wagyu-boneless-ribeye-steak"
+      },
+      {
+        "evidence_key": "P218",
+        "source_url": "https://shop.creekstonefarms.com/products/american-wagyu-boneless-ribeye-steak"
+      },
+      {
+        "evidence_key": "P219",
+        "source_url": "https://shop.creekstonefarms.com/products/american-wagyu-filet-mignon"
+      },
+      {
+        "evidence_key": "P220",
+        "source_url": "https://shop.creekstonefarms.com/products/american-wagyu-beef-patties"
+      },
+      {
+        "evidence_key": "P221",
+        "source_url": "https://holygrailsteak.com/collections/american-wagyu/products/holy-grail-burger"
+      },
+      {
+        "evidence_key": "P222",
+        "source_url": "https://holygrailsteak.com/collections/american-wagyu/products/tajima-american-wagyu-ground-beef"
+      },
+      {
+        "evidence_key": "P223",
+        "source_url": "https://www.lonemountainwagyu.com/products/burger-patties"
+      },
+      {
+        "evidence_key": "P224",
+        "source_url": "https://www.lonemountainwagyu.com/products/ground-beef"
+      },
+      {
+        "evidence_key": "P225",
+        "source_url": "https://www.crowdcow.com/products/wagyu-new-york-strip-steak?offer=itufcky8moo"
+      },
+      {
+        "evidence_key": "P226",
+        "source_url": "https://www.crowdcow.com/products/wagyu-tenderloin-tips?offer=iqoa9clz1au"
+      },
+      {
+        "evidence_key": "P227",
+        "source_url": "https://www.crowdcow.com/products/wagyu-whole-brisket?offer=inh2mjdlzwb"
+      },
+      {
+        "evidence_key": "P228",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/sirloin-tips"
+      },
+      {
+        "evidence_key": "P229",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/filet-tips"
+      },
+      {
+        "evidence_key": "P230",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/short-ribs"
+      },
+      {
+        "evidence_key": "P231",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/the-standard-wagyu-bundle"
+      },
+      {
+        "evidence_key": "P232",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/american-wagyu-whole-beef"
+      },
+      {
+        "evidence_key": "P233",
+        "source_url": "https://snakeriverfarms.com/products/ny-strip-steak"
+      },
+      {
+        "evidence_key": "P234",
+        "source_url": "https://snakeriverfarms.com/products/wagyu-hamburger-patties"
+      },
+      {
+        "evidence_key": "P235",
+        "source_url": "https://snakeriverfarms.com/products/top-sirloin-steak"
+      },
+      {
+        "evidence_key": "P236",
+        "source_url": "https://snakeriverfarms.com/products/brisket"
+      },
+      {
+        "evidence_key": "P237",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/wagyu-ground-beef-25lb-bundle"
+      },
+      {
+        "evidence_key": "P238",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/wagyu-burger-patties"
+      },
+      {
+        "evidence_key": "P239",
+        "source_url": "https://www.crowdcow.com/products/wagyu-new-york-strip-steak?offer=itufcky8moo"
+      },
+      {
+        "evidence_key": "PX001",
+        "source_url": "https://www.crowdcow.com/products/wagyu-ground-beef?offer=idiccpurlo3"
+      },
+      {
+        "evidence_key": "PX002",
+        "source_url": "https://www.crowdcow.com/products/wagyu-filet-mignon-steak?offer=igiflhbcfmg"
+      },
+      {
+        "evidence_key": "PX003",
+        "source_url": "https://www.crowdcow.com/products/wagyu-ribeye-roast?offer=iaugnutrt7r"
+      },
+      {
+        "evidence_key": "PX004",
+        "source_url": "https://www.crowdcow.com/products/wagyu-ribeye-steak?offer=ikak0qull7b"
+      },
+      {
+        "evidence_key": "PX005",
+        "source_url": "https://www.crowdcow.com/products/wagyu-chuck-roast?offer=itbjxnxn0vg"
+      },
+      {
+        "evidence_key": "PX006",
+        "source_url": "https://www.crowdcow.com/products/wagyu-tomahawk-steak?offer=it0xxffds3o"
+      },
+      {
+        "evidence_key": "PX007",
+        "source_url": "https://www.crowdcow.com/products/wagyu-flat-iron-steak?offer=i83cdwqwxn3"
+      },
+      {
+        "evidence_key": "PX008",
+        "source_url": "https://www.crowdcow.com/products/wagyu-manhattan-cut-new-york-steak?offer=iqvdnwabi6v"
+      },
+      {
+        "evidence_key": "PX009",
+        "source_url": "https://www.crowdcow.com/products/wagyu-denver-steak?offer=iy6jd0tqhu3"
+      },
+      {
+        "evidence_key": "PX010",
+        "source_url": "https://www.crowdcow.com/products/wagyu-new-york-strip-end-cut-steak?offer=ih9kwp30ncl"
+      },
+      {
+        "evidence_key": "PX011",
+        "source_url": "https://www.crowdcow.com/products/wagyu-tri-tip-roast?offer=ieo5jrzddtk"
+      },
+      {
+        "evidence_key": "PX012",
+        "source_url": "https://www.crowdcow.com/products/wagyu-bone-in-rib-steak?offer=i1qjxtiqf0w"
+      },
+      {
+        "evidence_key": "PX013",
+        "source_url": "https://www.crowdcow.com/products/wagyu-burger-patties?offer=iwqynadfc9f"
+      },
+      {
+        "evidence_key": "PX014",
+        "source_url": "https://www.crowdcow.com/products/wagyu-stew-beef-portions?offer=inkmsqtrgzx"
+      },
+      {
+        "evidence_key": "PX015",
+        "source_url": "https://www.crowdcow.com/products/wagyu-beef-stir-fry?offer=ioppgvdglzs"
+      },
+      {
+        "evidence_key": "PX016",
+        "source_url": "https://www.crowdcow.com/products/mishima-american-wagyu-starter-kit?offer=iayxvafdyqr"
+      },
+      {
+        "evidence_key": "PX017",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/american-wagyu-half-beef"
+      },
+      {
+        "evidence_key": "PX018",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/american-wagyu-quarter-beef"
+      },
+      {
+        "evidence_key": "PX019",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/baseball-steak"
+      },
+      {
+        "evidence_key": "PX020",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/beef-belly"
+      },
+      {
+        "evidence_key": "PX021",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/boneless-prime-rib"
+      },
+      {
+        "evidence_key": "PX022",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/denver-steak"
+      },
+      {
+        "evidence_key": "PX023",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/end-cut-ny"
+      },
+      {
+        "evidence_key": "PX024",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/the-estate-wagyu-bundle"
+      },
+      {
+        "evidence_key": "PX025",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/the-introduction-wagyu-bundle"
+      },
+      {
+        "evidence_key": "PX026",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/the-legacy-wagyu-bundle"
+      },
+      {
+        "evidence_key": "PX027",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/the-reserve-wagyu-bundle"
+      },
+      {
+        "evidence_key": "PX028",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/the-signature-wagyu-bundle"
+      },
+      {
+        "evidence_key": "PX029",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/tomahawk"
+      },
+      {
+        "evidence_key": "PX030",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/wagyu-beef-bacon-10-pack"
+      },
+      {
+        "evidence_key": "PX031",
+        "source_url": "https://dizzycreekcraftbeef.com/products/product/whole-tenderloin-roast"
+      },
+      {
+        "evidence_key": "PX032",
+        "source_url": "https://www.allenbrothers.com/products/rosewood-wagyu-boneless-strip-steak"
+      },
+      {
+        "evidence_key": "PX033",
+        "source_url": "https://www.allenbrothers.com/products/rosewood-wagyu-bavette"
+      },
+      {
+        "evidence_key": "PX034",
+        "source_url": "https://www.allenbrothers.com/products/rosewood-wagyu-plate-short-ribs"
+      },
+      {
+        "evidence_key": "PX035",
+        "source_url": "https://www.allenbrothers.com/products/wagyu-burgers"
+      },
+      {
+        "evidence_key": "PX036",
+        "source_url": "https://www.allenbrothers.com/products/wagyu-short-ribs-flanken-cut"
+      },
+      {
+        "evidence_key": "PX037",
+        "source_url": "https://www.allenbrothers.com/products/texas-wagyu-blend-ground"
+      },
+      {
+        "evidence_key": "PX038",
+        "source_url": "https://snakeriverfarms.com/products/steak-chops-wagyu-essentials"
+      },
+      {
+        "evidence_key": "PX039",
+        "source_url": "https://snakeriverfarms.com/products/surf-turf-wagyu-essentials"
+      },
+      {
+        "evidence_key": "PX040",
+        "source_url": "https://snakeriverfarms.com/products/ground-beef-wagyu-essentials"
+      },
+      {
+        "evidence_key": "PX041",
+        "source_url": "https://snakeriverfarms.com/products/steak-collection-wagyu-essentials"
+      },
+      {
+        "evidence_key": "W201",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "SEO201",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "A201",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "A202",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "A203",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "A204",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "A205",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "W202",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "SEO202",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "A206",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "A207",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "A208",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "A209",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "A210",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "W203",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "SEO203",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "A211",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "A212",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "A213",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "A214",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "A215",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "W204",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "SEO204",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "A216",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "A217",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "A218",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "A219",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "A220",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "W205",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "SEO205",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "A221",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "A222",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "A223",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "A224",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "A225",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "W206",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "SEO206",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "A226",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "A227",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "A228",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "A229",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "A230",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "W207",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "SEO207",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "A231",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "A232",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "A233",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "A234",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "A235",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "W208",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "SEO208",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "A236",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "A237",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "A238",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "A239",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "A240",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "W209",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "SEO209",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "A241",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "A242",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "A243",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "A244",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "A245",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "W210",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "SEO210",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "A246",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "A247",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "A248",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "A249",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "A250",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "W211",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "SEO211",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "A251",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "A252",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "A253",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "A254",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "A255",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "LH-C001-1",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "LH-C001-2",
+        "source_url": "https://dizzycreekcraftbeef.com/"
+      },
+      {
+        "evidence_key": "LH-C002-1",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "LH-C002-2",
+        "source_url": "https://snakeriverfarms.com/"
+      },
+      {
+        "evidence_key": "LH-C003-1",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "LH-C003-2",
+        "source_url": "https://imperialwagyubeef.com/"
+      },
+      {
+        "evidence_key": "LH-C004-1",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "LH-C004-2",
+        "source_url": "https://www.mishimareserve.com/"
+      },
+      {
+        "evidence_key": "LH-C005-1",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "LH-C005-2",
+        "source_url": "https://heartbrandbeef.com/"
+      },
+      {
+        "evidence_key": "LH-C006-1",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "LH-C006-2",
+        "source_url": "https://www.lonemountainwagyu.com/"
+      },
+      {
+        "evidence_key": "LH-C007-1",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "LH-C007-2",
+        "source_url": "https://holygrailsteak.com/"
+      },
+      {
+        "evidence_key": "LH-C008-1",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "LH-C008-2",
+        "source_url": "https://www.allenbrothers.com/"
+      },
+      {
+        "evidence_key": "LH-C009-1",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "LH-C009-2",
+        "source_url": "https://www.crowdcow.com/"
+      },
+      {
+        "evidence_key": "LH-C010-1",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "LH-C010-2",
+        "source_url": "https://kccattlecompany.com/"
+      },
+      {
+        "evidence_key": "LH-C011-1",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "LH-C011-2",
+        "source_url": "https://creekstonefarms.com/"
+      },
+      {
+        "evidence_key": "SP201",
+        "source_url": "https://shopvision.ai/brands/snake-river-farms"
+      },
+      {
+        "evidence_key": "AD201",
+        "source_url": "https://www.facebook.com/ads/library/"
+      },
+      {
+        "evidence_key": "AD202",
+        "source_url": "https://adstransparency.google.com/"
+      },
+      {
+        "evidence_key": "AD203",
+        "source_url": "https://library.tiktok.com/ads/"
+      },
+      {
+        "evidence_key": "AD204",
+        "source_url": "https://shopvision.ai/brands/snake-river-farms"
+      },
+      {
+        "evidence_key": "R201",
+        "source_url": "https://www.677prime.com/dinner-menu"
+      },
+      {
+        "evidence_key": "R202",
+        "source_url": "https://saltandcharsaratoga.com/menus/"
+      },
+      {
+        "evidence_key": "R203",
+        "source_url": "https://blackandbluesteakandcrab.com/albany/menu/"
+      },
+      {
+        "evidence_key": "R204",
+        "source_url": "https://morrisseyslounge.com/home/dinein-menus/"
+      },
+      {
+        "evidence_key": "R205",
+        "source_url": "https://hudsonhouseinn.com/dinner-menu/"
+      },
+      {
+        "evidence_key": "R206",
+        "source_url": "https://citywinery.com/pages/hudson-valley-menus"
+      },
+      {
+        "evidence_key": "R207",
+        "source_url": "https://www.redhatontheriver.com/menus/"
+      },
+      {
+        "evidence_key": "R208",
+        "source_url": "https://www.goosefeatherny.com/menu"
+      },
+      {
+        "evidence_key": "R209",
+        "source_url": "https://benjaminsteakhouse.com/westchester/our-menus/"
+      },
+      {
+        "evidence_key": "R210",
+        "source_url": "https://www.keens.com/lunch/"
+      },
+      {
+        "evidence_key": "R211",
+        "source_url": "https://www.gallaghersnysteakhouse.com/menu/lunch-copy/"
+      },
+      {
+        "evidence_key": "R212",
+        "source_url": "https://www.qualitymeatsnyc.com/menus/lunch"
+      },
+      {
+        "evidence_key": "R213",
+        "source_url": "https://www.saltandcharcoal.com/dinner"
+      },
+      {
+        "evidence_key": "R214",
+        "source_url": "https://railssteakhouse.com/menus/dinner"
+      },
+      {
+        "evidence_key": "R215",
+        "source_url": "https://www.riverpalm.com/our-menus/"
+      },
+      {
+        "evidence_key": "R216",
+        "source_url": "https://www.oceanosrestaurant.com/menus/"
+      },
+      {
+        "evidence_key": "R217",
+        "source_url": "https://www.bottagra.com/menus"
+      },
+      {
+        "evidence_key": "R218",
+        "source_url": "https://www.thebrownstone.com/wp-content/uploads/2021/07/Non-Wedding-or-Banquet-Menu-Sep-2026-compressed.pdf"
+      },
+      {
+        "evidence_key": "R219",
+        "source_url": "https://order.toasttab.com/online/giuseppe-restaurant"
+      },
+      {
+        "evidence_key": "R220",
+        "source_url": "https://theshepnj.com/-food-menu"
+      },
+      {
+        "evidence_key": "DN201",
+        "source_url": "https://japanpremiumbeef.com/"
+      },
+      {
+        "evidence_key": "DN202",
+        "source_url": "https://www.tomoefoodservices.com/"
+      },
+      {
+        "evidence_key": "DN203",
+        "source_url": "https://newyorkprimebeef.com/pages/wholesale-program"
+      },
+      {
+        "evidence_key": "DN204",
+        "source_url": "https://www.lobels.com/pages/faq"
+      },
+      {
+        "evidence_key": "DN205",
+        "source_url": "https://www.piccininibros.com/"
+      },
+      {
+        "evidence_key": "DN206",
+        "source_url": "https://www.paisanosprovisions.com/"
+      },
+      {
+        "evidence_key": "DN207",
+        "source_url": "https://www.masterpurveyors.com/"
+      },
+      {
+        "evidence_key": "DN208",
+        "source_url": "https://farmingdalemeatmarket.com/"
+      },
+      {
+        "evidence_key": "DN209",
+        "source_url": "https://www.catskillfarm.com/"
+      },
+      {
+        "evidence_key": "DN210",
+        "source_url": "https://www.adventureinfood.com/"
+      },
+      {
+        "evidence_key": "DN211",
+        "source_url": "https://www.lafrieda.com/"
+      },
+      {
+        "evidence_key": "DN212",
+        "source_url": "https://www.debragga.com/"
+      },
+      {
+        "evidence_key": "DN213",
+        "source_url": "https://www.dartagnan.com/"
+      },
+      {
+        "evidence_key": "DN214",
+        "source_url": "https://www.fossilfarms.com/pages/wholesale-inquiry"
+      },
+      {
+        "evidence_key": "DN215",
+        "source_url": "https://marxfoodservice.com/wholesale/"
+      },
+      {
+        "evidence_key": "DN216",
+        "source_url": "https://rastellifoodsgroup.com/"
+      },
+      {
+        "evidence_key": "DN217",
+        "source_url": "https://koreanbutchery.com/"
+      },
+      {
+        "evidence_key": "DN218",
+        "source_url": "https://performancefoodservice.com/our-locations/metro-ny/"
+      },
+      {
+        "evidence_key": "MK201",
+        "source_url": "https://snakeriverfarms.com/pages/snake-river-farms-first"
+      },
+      {
+        "evidence_key": "MK202",
+        "source_url": "https://snakeriverfarms.com/pages/official-rules"
+      },
+      {
+        "evidence_key": "MK203",
+        "source_url": "https://idahopreferred.com/members/snake-river-farms/"
+      },
+      {
+        "evidence_key": "FC301",
+        "source_url": "https://mcleanbeef.com/"
+      },
+      {
+        "evidence_key": "FC302",
+        "source_url": "https://www.okfarmbureau.org/beef-on-demand/"
+      },
+      {
+        "evidence_key": "FC303",
+        "source_url": "https://dreamy280.com/meat-vending-machine"
+      },
+      {
+        "evidence_key": "FC304",
+        "source_url": "https://www.farmshow.com/a_article.php?aid=34334"
+      },
+      {
+        "evidence_key": "FC305",
+        "source_url": "https://www.kcur.org/2023-02-04/front-range-coffee-green-grass-beef-weston-missouri-waldo-kansas-city-vending-machine"
+      },
+      {
+        "evidence_key": "FC306",
+        "source_url": "https://www.vendingtimes.com/news/beef-on-demand-nebraska-farm-debuts-247-vending-machine/"
+      },
+      {
+        "evidence_key": "FC307",
+        "source_url": "https://patch.com/new-york/bronxville/meat-vending-machine-company-closes-retail-locations"
+      },
+      {
+        "evidence_key": "FC308",
+        "source_url": "https://www.fodors.com/news/photos/meat-vending-machines-in-the-united-states"
+      },
+      {
+        "evidence_key": "FC309",
+        "source_url": "https://www.northyorkmoors.org.uk/taste-of-the-north-york-moors/food-producers/new-sheepfold-farm"
+      },
+      {
+        "evidence_key": "FC310",
+        "source_url": "https://www.businesssurrey.co.uk/meat-vending-machine-coming-to-surrey-farm-thanks-to-economic-growth-fund/"
+      },
+      {
+        "evidence_key": "FE301",
+        "source_url": "https://www.gofoodservice.com/p/true-gdm-10f-hctsl01"
+      },
+      {
+        "evidence_key": "FE302",
+        "source_url": "https://maychivending.com/products/u2-freeze-us"
+      },
+      {
+        "evidence_key": "FE303",
+        "source_url": "https://aivends.com/products/haha-freezer-550-ai-smart-freezer-vending"
+      },
+      {
+        "evidence_key": "FE304",
+        "source_url": "https://evending.com/collections/all/products/usi-spectra-launch-frozen-ai-smart-cooler"
+      },
+      {
+        "evidence_key": "FE305",
+        "source_url": "https://redyref.com/smart-fresh-food-fridge-vending-machine/"
+      },
+      {
+        "evidence_key": "FE306",
+        "source_url": "https://evending.com/products/365-retail-markets-picofreezer-vision-ai-smart-cooler"
+      },
+      {
+        "evidence_key": "FE307",
+        "source_url": "https://www.vendingsvs.com/equipment/usi-evoke-frozen-food"
+      },
+      {
+        "evidence_key": "FE308",
+        "source_url": "https://www.eemvending.co.uk/"
+      },
+      {
+        "evidence_key": "FL301",
+        "source_url": "https://www.abmasfarm.com/hours-of-operation/"
+      },
+      {
+        "evidence_key": "FL302",
+        "source_url": "https://demarestfarms.com/contact-us/"
+      },
+      {
+        "evidence_key": "FL303",
+        "source_url": "https://dreyerfarms.com/"
+      },
+      {
+        "evidence_key": "FL304",
+        "source_url": "https://harvestmoonfarmandorchard.com/contact-us"
+      },
+      {
+        "evidence_key": "FL305",
+        "source_url": "https://www.hemlockhillfarm.com/"
+      },
+      {
+        "evidence_key": "FL306",
+        "source_url": "https://www.secorfarms.com/"
+      },
+      {
+        "evidence_key": "FL307",
+        "source_url": "https://smokerguru.com/pages/about-best-bbq-store-online"
+      },
+      {
+        "evidence_key": "FL308",
+        "source_url": "https://ramseyoutdoor.com/pages/find-a-store"
+      },
+      {
+        "evidence_key": "FR301",
+        "source_url": "https://www.law.cornell.edu/cfr/text/9/303.1"
+      },
+      {
+        "evidence_key": "FR302",
+        "source_url": "https://www.law.cornell.edu/cfr/text/9/317.2"
+      },
+      {
+        "evidence_key": "FR303",
+        "source_url": "https://www.law.cornell.edu/regulations/new-york/10-NYCRR-14-5.180"
+      },
+      {
+        "evidence_key": "FR304",
+        "source_url": "https://www.nyc.gov/assets/dcas/downloads/pdf/business/rfp-rfb-rfei/rfei-006.pdf"
+      },
+      {
+        "evidence_key": "FR305",
+        "source_url": "https://www.law.cornell.edu/regulations/new-york/10-NYCRR-14-5.40"
+      },
+      {
+        "evidence_key": "FR306",
+        "source_url": "https://www.nj.gov/health/ceohs/phfpp/retailfood/index.shtml"
+      },
+      {
+        "evidence_key": "FR307",
+        "source_url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-8-24-3-5"
+      },
+      {
+        "evidence_key": "FR308",
+        "source_url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-8-24-4-12"
+      },
+      {
+        "evidence_key": "FR309",
+        "source_url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/food_sold_from_vending_machines.htm"
+      },
+      {
+        "evidence_key": "FR310",
+        "source_url": "https://www.nj.gov/treasury/taxation/pdf/pubs/sales/anj16.pdf"
+      },
+      {
+        "evidence_key": "FR311",
+        "source_url": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety"
+      },
+      {
+        "evidence_key": "FR312",
+        "source_url": "https://www.access-board.gov/ada/chapter/ch02/"
+      },
+      {
+        "evidence_key": "FR313",
+        "source_url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-18-24-16-5"
+      },
+      {
+        "evidence_key": "FR314",
+        "source_url": "https://www.nysenate.gov/legislation/laws/GBS/396-II"
+      },
+      {
+        "evidence_key": "FR315",
+        "source_url": "https://www.nyc.gov/assets/dca/downloads/pdf/businesses/CashlessBanGuidance-AppBasedTransactions.pdf"
+      },
+      {
+        "evidence_key": "FR316",
+        "source_url": "https://pub.njleg.gov/bills/2020/AL21/28_.PDF"
+      },
+      {
+        "evidence_key": "R4-C012",
+        "source_url": "https://japanpremiumbeef.com/"
+      },
+      {
+        "evidence_key": "R4-C013",
+        "source_url": "https://www.tomoefoodservices.com/"
+      },
+      {
+        "evidence_key": "R4-C014",
+        "source_url": "https://newyorkprimebeef.com/"
+      },
+      {
+        "evidence_key": "R4-C015",
+        "source_url": "https://www.lobels.com/"
+      },
+      {
+        "evidence_key": "R4-C016",
+        "source_url": "https://www.piccininibros.com/"
+      },
+      {
+        "evidence_key": "R4-C017",
+        "source_url": "https://www.paisanosprovisions.com/"
+      },
+      {
+        "evidence_key": "R4-C018",
+        "source_url": "https://www.masterpurveyors.com/"
+      },
+      {
+        "evidence_key": "R4-C019",
+        "source_url": "https://farmingdalemeatmarket.com/"
+      },
+      {
+        "evidence_key": "R4-C020",
+        "source_url": "https://www.catskillfarm.com/"
+      },
+      {
+        "evidence_key": "R4-C021",
+        "source_url": "https://www.adventureinfood.com/"
+      },
+      {
+        "evidence_key": "R4-C022",
+        "source_url": "https://www.lafrieda.com/"
+      },
+      {
+        "evidence_key": "R4-C023",
+        "source_url": "https://www.debragga.com/"
+      },
+      {
+        "evidence_key": "R4-C024",
+        "source_url": "https://www.dartagnan.com/"
+      },
+      {
+        "evidence_key": "R4-C025",
+        "source_url": "https://www.fossilfarms.com/"
+      },
+      {
+        "evidence_key": "R4-C026",
+        "source_url": "https://marxfoodservice.com/"
+      },
+      {
+        "evidence_key": "R4-C027",
+        "source_url": "https://rastellifoodsgroup.com/"
+      },
+      {
+        "evidence_key": "R4-C028",
+        "source_url": "https://koreanbutchery.com/"
+      },
+      {
+        "evidence_key": "R4-C029",
+        "source_url": "https://performancefoodservice.com/our-locations/metro-ny/"
+      }
+    ]
+  }
+}
