@@ -43,4 +43,6 @@ Public prices and programmes are qualified in the relevant views. Missing prices
 
 ## Hosting
 
-The default configuration binds to localhost. Remote use requires the application's OIDC authentication mode and an explicit authorized-email allowlist. Keep provider configuration and credentials in `.streamlit/secrets.toml` or the hosting secret store; never commit them. This repository upload does not deploy a hosted application.
+This is the public client-data edition, configured for Streamlit Community Cloud. Deploy the `main` branch with `app.py` as the entry point and Python 3.12. Public mode validates that the included dataset is the client export before rendering; the original internal research dataset is not included.
+
+Financial inputs remain session-scoped and are not written to the repository or a database. For restricted hosting, set `DCC_AUTH_MODE="oidc"`, configure the identity provider in the host secret store and set `DCC_ALLOWED_EMAILS` to an explicit authorized-email allowlist. Do not commit credentials.
