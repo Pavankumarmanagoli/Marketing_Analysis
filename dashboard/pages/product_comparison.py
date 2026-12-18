@@ -14,7 +14,7 @@ def _show(rows):
  display=[]
  for r in rows:
   w=f"{r['weight_lb']:g} lb" if r['weight_lb'] is not None else f"{r['weight_min_lb']:g}–{r['weight_max_lb']:g} lb" if r['weight_min_lb'] is not None else 'Not verified'
-  display.append({'Brand':r['brand_name'],'Product':r['title'],'Website variant / sold as':r['variant'],'Classification':r['classification'],'Standard website pack price':r['standard_pack_price'],'Current selling price':r['current_pack_price'],'Price basis':r['price_basis'],'Documented pack weight':w,'Standard price per lb':_price(r),'Weight reference':r['weight_text'] or r['weight_basis'],'Status':r['stock_status'],'Source':r['url']})
+  display.append({'Brand':r['brand_name'],'Product':r['title'],'Website variant / sold as':r['variant'],'Classification':r['classification'],'Cut / portion':r['cut'],'Standard website pack price':r['standard_pack_price'],'Current selling price':r['current_pack_price'],'Price basis':r['price_basis'],'Documented pack weight':w,'Standard price per lb':_price(r),'Weight reference':r['weight_text'] or r['weight_basis'],'Status':r['stock_status'],'Source':r['url']})
  st.dataframe(pd.DataFrame(display),hide_index=True,width='stretch',column_config={'Source':st.column_config.LinkColumn('Official product page'),'Standard website pack price':st.column_config.NumberColumn(format='$%.2f'),'Current selling price':st.column_config.NumberColumn(format='$%.2f')})
 
 def render(t=None,scope=None):
@@ -28,7 +28,7 @@ def render(t=None,scope=None):
   st.caption(f"All {len(choices)} Dizzy Creek product pages are retained. Same-cut references can differ in grade, breed, aging, form and pack size. Bundles are not single-cut equivalents.")
   for brand in d['brands']:
    st.subheader(brand['name'])
-   rows=[r for r in d['offers'] if (r['product_id']==key if brand['id']=='dc' else r['brand']==brand['id'] and r['cut']==p['cut'] and r['species']==p['species'] and not r['restricted_offer'])]
+   rows=[r for r in d['offers'] if (r['product_id']==key if brand['id']=='dc' else r['brand']==brand['id'] and (r['cut']==p['cut'] or p['cut']=='Brisket' and r['cut'] in ['Brisket flat','Brisket point']) and r['species']==p['species'] and not r['restricted_offer'])]
    if rows:_show(rows)
    else:
     review=d['gap_reviews'].get(brand['id']+'|'+p['cut'],{});st.write(review.get('status','Public listing not yet verified'))

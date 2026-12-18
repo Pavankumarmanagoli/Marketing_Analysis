@@ -12,15 +12,15 @@ Standard price uses the published regular/reference price where it exceeds the c
 
 ## Weight normalization
 
-616 offers have a documented point weight or bounded weight range. Unit prices are recalculated from preserved pack prices and net contents. Shopify shipping-weight fields are never used. Complete bundles use all stated components, including quantities inside each package; mixed bundle prices are not attributed to individual cuts. Ranges invert the denominator correctly: pack price / maximum weight is the lower unit price.
+614 offers have a documented point weight or bounded weight range. Unit prices are recalculated from preserved pack prices and net contents. Shopify shipping-weight fields are never used. Complete bundles use all stated components, including quantities inside each package; mixed bundle prices are not attributed to individual cuts. Ranges invert the denominator correctly: pack price / maximum weight is the lower unit price.
 
 The review specifically checked nested filet packages, two-portion seafood packs, snack bags, multi-patty boxes, Master Purveyors sampler component sums, and all Dizzy Creek case/share/bundle specifications. Three Dizzy Creek chef-selected bundles have incomplete weights and retain only their published pack price. A Pat LaFrieda patty variant states both 2 × 6 ounces and 0.7 pounds; this inconsistency is disclosed and its unit price is withheld. Average and estimated packaged weights are labeled and are not represented as delivered measurements.
 
-The remaining 145 offers include nonfood items and products with unverified or conflicting weights. They are retained, not assigned a guessed denominator. A statement that weight is not verified does not assert that the seller never publishes it elsewhere.
+The remaining 147 offers include nonfood items and products with unverified or conflicting weights. They are retained, not assigned a guessed denominator. A statement that weight is not verified does not assert that the seller never publishes it elsewhere.
 
 ## Matching and apparent gaps
 
-Matches use cut family and species, with preparation, grade, aging, bone and pack differences disclosed. A grade filter or cut-family match does not establish exact product equivalence. Corporate, conditional and free promotional offers are retained in the full catalog but excluded from general comparisons.
+Matches use cut family and species (including explicitly labeled brisket flat/point portions for a whole-brisket reference), with preparation, grade, aging, bone and pack differences disclosed. A grade filter or cut-family match does not establish exact product equivalence. Corporate, conditional and free promotional offers are retained in the full catalog but excluded from general comparisons.
 
 Official catalogs, pagination, product sitemaps, relevant collection/wholesale pages, linked brochures and targeted public searches were reviewed. Pat LaFrieda's linked wholesale brochure provides several cut mentions without public prices. Master Purveyors distributor/marketplace references and historical ground-beef mentions remain separate. Stale search snippets, restaurant dish prices, and non-equivalent cuts were not substituted into retail comparisons. A negative public-listing result means no listing was located within this reviewed scope; it does not establish inability to supply privately.
 
