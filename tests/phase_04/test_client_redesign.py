@@ -21,7 +21,7 @@ def test_comparison_selection_keeps_reference_and_selected_peer():
  assert len(a.get('plotly_chart'))==1
 
 def test_all_primary_navigation_is_visible():
- a=app('executive');assert len(a.radio(key='nav_page').options)==8
+ a=app('executive');assert len(a.radio(key='nav_page').options)==9;assert 'Four-Brand Product Comparison' in a.radio(key='nav_page').options
  a.radio(key='nav_page').set_value('Freezer retail').run();assert not a.exception;assert a.query_params['page']=='freezer'
 
 def test_freezer_retains_closed_case_and_distinct_formats():
