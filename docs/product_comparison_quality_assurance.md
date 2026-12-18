@@ -12,11 +12,13 @@ Standard price uses the published regular/reference price where it exceeds the c
 
 ## Weight normalization
 
-614 offers have a documented point weight or bounded weight range. Unit prices are recalculated from preserved pack prices and net contents. Shopify shipping-weight fields are never used. Complete bundles use all stated components, including quantities inside each package; mixed bundle prices are not attributed to individual cuts. Ranges invert the denominator correctly: pack price / maximum weight is the lower unit price.
+662 offers have a documented point weight or bounded weight range. Unit prices are recalculated from preserved pack prices and net contents. Shopify shipping-weight fields are never used. Complete bundles use all stated components, including quantities inside each package; mixed bundle prices are not attributed to individual cuts. Ranges invert the denominator correctly: pack price / maximum weight is the lower unit price.
+
+The final description-level review added 48 documented weights beyond the initial field extraction, including Pat LaFrieda’s 10 lb brisket, complete steak bundles, six-frankfurter net pack weight, and Snake River Farms’ complete sausage packages and roast ranges. Wines explicitly sold separately are excluded from steak-flight contents. A bone-in/boneless text conflict on one six-pack remains disclosed in its calculation reference.
 
 The review specifically checked nested filet packages, two-portion seafood packs, snack bags, multi-patty boxes, Master Purveyors sampler component sums, and all Dizzy Creek case/share/bundle specifications. Three Dizzy Creek chef-selected bundles have incomplete weights and retain only their published pack price. A Pat LaFrieda patty variant states both 2 × 6 ounces and 0.7 pounds; this inconsistency is disclosed and its unit price is withheld. Average and estimated packaged weights are labeled and are not represented as delivered measurements.
 
-The remaining 147 offers include nonfood items and products with unverified or conflicting weights. They are retained, not assigned a guessed denominator. A statement that weight is not verified does not assert that the seller never publishes it elsewhere.
+The remaining 99 offers include nonfood items and products with unverified or conflicting weights. They are retained, not assigned a guessed denominator. A statement that weight is not verified does not assert that the seller never publishes it elsewhere.
 
 ## Matching and apparent gaps
 
